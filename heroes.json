@@ -1,11 +1,16 @@
 {
- "version": "2.1",
+ "version": "2.2",
  "patch": "Season 43 · Patch 2.2.38 (Des 2026)",
  "updated": "2026-12-18",
  "heroes": [
   {
    "name": "Akai",
    "role": "Tank",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -21,6 +26,11 @@
   {
    "name": "Alice",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Mid"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -35,6 +45,10 @@
   {
    "name": "Atlas",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -50,6 +64,11 @@
   {
    "name": "Barats",
    "role": "Tank",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "EXP"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -64,6 +83,11 @@
   {
    "name": "Baxia",
    "role": "Tank",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Roam"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -78,6 +102,10 @@
   {
    "name": "Belerick",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -92,6 +120,11 @@
   {
    "name": "Carmilla",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "EXP"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -106,6 +139,10 @@
   {
    "name": "Chip",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -121,6 +158,11 @@
   {
    "name": "Edith",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Karrie",
     "Lunox",
@@ -135,6 +177,10 @@
   {
    "name": "Franco",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Wanwan",
@@ -150,6 +196,11 @@
   {
    "name": "Fredrinn",
    "role": "Tank",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "EXP"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -164,6 +215,11 @@
   {
    "name": "Gatotkaca",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -178,6 +234,10 @@
   {
    "name": "Gloo",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Karrie",
@@ -192,6 +252,11 @@
   {
    "name": "Grock",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "EXP"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -208,6 +273,11 @@
   {
    "name": "Hilda",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "EXP"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -222,6 +292,10 @@
   {
    "name": "Hylos",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Karrie",
     "Lunox",
@@ -236,6 +310,10 @@
   {
    "name": "Johnson",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -250,6 +328,10 @@
   {
    "name": "Khufra",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Lylia",
@@ -265,6 +347,11 @@
   {
    "name": "Masha",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Karrie",
     "Valir",
@@ -279,6 +366,10 @@
   {
    "name": "Minotaur",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -293,6 +384,10 @@
   {
    "name": "Tigreal",
    "role": "Tank",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -308,6 +403,10 @@
   {
    "name": "Uranus",
    "role": "Tank",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Karrie",
     "Esmeralda",
@@ -322,6 +421,10 @@
   {
    "name": "Aldous",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -336,6 +439,10 @@
   {
    "name": "Alpha",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -350,6 +457,11 @@
   {
    "name": "Alucard",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -364,6 +476,10 @@
   {
    "name": "Argus",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -378,6 +494,10 @@
   {
    "name": "Arlott",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Diggie",
@@ -392,6 +512,10 @@
   {
    "name": "Aulus",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -406,6 +530,10 @@
   {
    "name": "Badang",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -420,6 +548,10 @@
   {
    "name": "Balmond",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -434,6 +566,11 @@
   {
    "name": "Bane",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -448,6 +585,10 @@
   {
    "name": "Benedetta",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Phoveus",
@@ -462,6 +603,11 @@
   {
    "name": "Chou",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Khufra",
     "Diggie",
@@ -477,6 +623,10 @@
   {
    "name": "Cici",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -491,6 +641,11 @@
   {
    "name": "Dyrroth",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -505,6 +660,11 @@
   {
    "name": "Freya",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -519,6 +679,11 @@
   {
    "name": "Guinevere",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -533,6 +698,11 @@
   {
    "name": "Jawhead",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -547,6 +717,11 @@
   {
    "name": "Julian",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Mid"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -561,6 +736,11 @@
   {
    "name": "Kalea",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -575,6 +755,10 @@
   {
    "name": "Khaleed",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -589,6 +773,10 @@
   {
    "name": "Lapu-Lapu",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Esmeralda",
@@ -603,6 +791,10 @@
   {
    "name": "Leomord",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -617,6 +809,11 @@
   {
    "name": "Lukas",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -631,6 +828,10 @@
   {
    "name": "Martis",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -645,6 +846,11 @@
   {
    "name": "Minsitthar",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Diggie",
@@ -660,6 +866,10 @@
   {
    "name": "Paquito",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Phoveus",
@@ -674,6 +884,10 @@
   {
    "name": "Phoveus",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Diggie",
@@ -689,6 +903,11 @@
   {
    "name": "Ruby",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Diggie",
@@ -703,6 +922,10 @@
   {
    "name": "Silvanna",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -717,6 +940,10 @@
   {
    "name": "Sora",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -731,6 +958,11 @@
   {
    "name": "Sun",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -745,6 +977,10 @@
   {
    "name": "Suyou",
    "role": "Fighter",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -759,6 +995,10 @@
   {
    "name": "Terizla",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Lylia",
@@ -773,6 +1013,10 @@
   {
    "name": "Thamuz",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Khufra",
@@ -787,6 +1031,10 @@
   {
    "name": "X.Borg",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Lunox",
     "Karrie",
@@ -801,6 +1049,11 @@
   {
    "name": "Yin",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -815,6 +1068,10 @@
   {
    "name": "Yu Zhong",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP"
+   ],
    "counters": [
     "Valir",
     "Karrie",
@@ -829,6 +1086,11 @@
   {
    "name": "Zilong",
    "role": "Fighter",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -843,6 +1105,10 @@
   {
    "name": "Aamon",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -857,6 +1123,10 @@
   {
    "name": "Fanny",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -871,6 +1141,11 @@
   {
    "name": "Gusion",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Mid"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -885,6 +1160,10 @@
   {
    "name": "Hanzo",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -899,6 +1178,10 @@
   {
    "name": "Hayabusa",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Saber",
     "Chou",
@@ -913,6 +1196,11 @@
   {
    "name": "Helcurt",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Khufra",
@@ -927,6 +1215,10 @@
   {
    "name": "Hirara",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -941,6 +1233,11 @@
   {
    "name": "Joy",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "EXP"
+   ],
    "counters": [
     "Khufra",
     "Phoveus",
@@ -955,6 +1252,10 @@
   {
    "name": "Karina",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -969,6 +1270,10 @@
   {
    "name": "Lancelot",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -983,6 +1288,10 @@
   {
    "name": "Ling",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -997,6 +1306,11 @@
   {
    "name": "Natalia",
    "role": "Assassin",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -1011,6 +1325,10 @@
   {
    "name": "Nolan",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -1025,6 +1343,11 @@
   {
    "name": "Saber",
    "role": "Assassin",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Winter Truncheon",
@@ -1040,6 +1363,10 @@
   {
    "name": "Aurora",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1054,6 +1381,10 @@
   {
    "name": "Cecilion",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1068,6 +1399,10 @@
   {
    "name": "Chang'e",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1082,6 +1417,10 @@
   {
    "name": "Cyclops",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Saber",
@@ -1096,6 +1435,10 @@
   {
    "name": "Dori",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1110,6 +1453,11 @@
   {
    "name": "Esmeralda",
    "role": "Mage",
+   "lane": "EXP",
+   "lanes": [
+    "EXP",
+    "Mid"
+   ],
    "counters": [
     "Valir",
     "Lunox",
@@ -1124,6 +1472,10 @@
   {
    "name": "Eudora",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1138,6 +1490,10 @@
   {
    "name": "Gord",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1152,6 +1508,11 @@
   {
    "name": "Harith",
    "role": "Mage",
+   "lane": "Gold",
+   "lanes": [
+    "Gold",
+    "Mid"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -1166,6 +1527,11 @@
   {
    "name": "Harley",
    "role": "Mage",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Mid"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -1180,6 +1546,10 @@
   {
    "name": "Kadita",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1194,6 +1564,10 @@
   {
    "name": "Kagura",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Lancelot",
     "Hayabusa",
@@ -1208,6 +1582,11 @@
   {
    "name": "Kimmy",
    "role": "Mage",
+   "lane": "Gold",
+   "lanes": [
+    "Gold",
+    "Mid"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1222,6 +1601,11 @@
   {
    "name": "Lunox",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid",
+    "Jungle"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1236,6 +1620,10 @@
   {
    "name": "Luo Yi",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1250,6 +1638,10 @@
   {
    "name": "Lylia",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1264,6 +1656,11 @@
   {
    "name": "Nana",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid",
+    "Roam"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1278,6 +1675,10 @@
   {
    "name": "Novaria",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1292,6 +1693,10 @@
   {
    "name": "Odette",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Saber",
@@ -1306,6 +1711,10 @@
   {
    "name": "Pharsa",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1320,6 +1729,11 @@
   {
    "name": "Selena",
    "role": "Mage",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1334,6 +1748,10 @@
   {
    "name": "Vale",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1348,6 +1766,10 @@
   {
    "name": "Valentina",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1362,6 +1784,11 @@
   {
    "name": "Valir",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid",
+    "Roam"
+   ],
    "counters": [
     "Lancelot",
     "Hayabusa",
@@ -1376,6 +1803,10 @@
   {
    "name": "Vexana",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1390,6 +1821,10 @@
   {
    "name": "Xavier",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Fanny",
     "Ling",
@@ -1404,6 +1839,10 @@
   {
    "name": "Yve",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1418,6 +1857,10 @@
   {
    "name": "Zetian",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1432,6 +1875,10 @@
   {
    "name": "Zhask",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Ling",
@@ -1446,6 +1893,10 @@
   {
    "name": "Zhuxin",
    "role": "Mage",
+   "lane": "Mid",
+   "lanes": [
+    "Mid"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1460,6 +1911,10 @@
   {
    "name": "Beatrix",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Fanny",
@@ -1474,6 +1929,10 @@
   {
    "name": "Brody",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Lancelot",
@@ -1488,6 +1947,10 @@
   {
    "name": "Bruno",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Khufra",
@@ -1502,6 +1965,10 @@
   {
    "name": "Claude",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Khufra",
@@ -1516,6 +1983,10 @@
   {
    "name": "Clint",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1530,6 +2001,11 @@
   {
    "name": "Granger",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold",
+    "Jungle"
+   ],
    "counters": [
     "Saber",
     "Fanny",
@@ -1544,6 +2020,10 @@
   {
    "name": "Hanabi",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1558,6 +2038,10 @@
   {
    "name": "Irithel",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1572,6 +2056,10 @@
   {
    "name": "Ixia",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Ling",
@@ -1586,6 +2074,10 @@
   {
    "name": "Karrie",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1600,6 +2092,10 @@
   {
    "name": "Layla",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Fanny",
@@ -1614,6 +2110,10 @@
   {
    "name": "Lesley",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1628,6 +2128,10 @@
   {
    "name": "Melissa",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1642,6 +2146,10 @@
   {
    "name": "Miya",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1656,6 +2164,10 @@
   {
    "name": "Moskov",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1670,6 +2182,10 @@
   {
    "name": "Natan",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1684,6 +2200,10 @@
   {
    "name": "Obsidia",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1698,6 +2218,11 @@
   {
    "name": "Popol and Kupa",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold",
+    "Jungle"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1712,6 +2237,11 @@
   {
    "name": "Roger",
    "role": "Marksman",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Gold"
+   ],
    "counters": [
     "Khufra",
     "Valir",
@@ -1726,6 +2256,10 @@
   {
    "name": "Wanwan",
    "role": "Marksman",
+   "lane": "Gold",
+   "lanes": [
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Khufra",
@@ -1740,6 +2274,11 @@
   {
    "name": "Yi Sun-shin",
    "role": "Marksman",
+   "lane": "Jungle",
+   "lanes": [
+    "Jungle",
+    "Gold"
+   ],
    "counters": [
     "Saber",
     "Hayabusa",
@@ -1754,6 +2293,10 @@
   {
    "name": "Angela",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -1768,6 +2311,10 @@
   {
    "name": "Diggie",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1783,6 +2330,10 @@
   {
    "name": "Estes",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Baxia",
@@ -1797,6 +2348,11 @@
   {
    "name": "Faramis",
    "role": "Support",
+   "lane": "Mid",
+   "lanes": [
+    "Mid",
+    "Roam"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1811,6 +2367,10 @@
   {
    "name": "Floryn",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
@@ -1825,6 +2385,11 @@
   {
    "name": "Kaja",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam",
+    "EXP"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -1840,6 +2405,10 @@
   {
    "name": "Lolita",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Valir",
     "Lunox",
@@ -1854,6 +2423,10 @@
   {
    "name": "Marcel",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Diggie",
     "Valir",
@@ -1868,6 +2441,10 @@
   {
    "name": "Mathilda",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Khufra",
     "Saber",
@@ -1882,6 +2459,10 @@
   {
    "name": "Rafaela",
    "role": "Support",
+   "lane": "Roam",
+   "lanes": [
+    "Roam"
+   ],
    "counters": [
     "Hayabusa",
     "Lancelot",
