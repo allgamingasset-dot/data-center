@@ -1,0 +1,823 @@
+{
+ "version": "1.1",
+ "patch": "Season 43 (Des 2026)",
+ "updated": "2026-12-18",
+ "heroes": [
+  {
+   "name": "Tigreal",
+   "role": "Tank",
+   "counters": [
+    "Diggie",
+    "Valir",
+    "Xavier"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Lancelot",
+    "Hayabusa"
+   ],
+   "tips": "Jangan berkumpul saat ultinya siap; simpan purify/ulti Diggie untuk membatalkan Implosion."
+  },
+  {
+   "name": "Atlas",
+   "role": "Tank",
+   "counters": [
+    "Diggie",
+    "Valir",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Miya",
+    "Layla",
+    "Hanabi"
+   ],
+   "tips": "Jaga jarak dari Fatal Links, jangan gerombol di satu titik."
+  },
+  {
+   "name": "Khufra",
+   "role": "Tank",
+   "counters": [
+    "Valir",
+    "Lylia",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Lancelot",
+    "Wanwan"
+   ],
+   "tips": "Bait Bouncing Ball dulu sebelum dash masuk; serang dari jarak jauh."
+  },
+  {
+   "name": "Franco",
+   "role": "Tank",
+   "counters": [
+    "Diggie",
+    "Wanwan",
+    "Kagura"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Ling",
+    "Hayabusa"
+   ],
+   "tips": "Bergerak zig-zag, jangan diam di semak; hook-nya mudah dihindari dengan dash."
+  },
+  {
+   "name": "Akai",
+   "role": "Tank",
+   "counters": [
+    "Diggie",
+    "Valir",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Ling",
+    "Lancelot"
+   ],
+   "tips": "Simpan skill kabur untuk lepas dari putaran ultinya di tembok."
+  },
+  {
+   "name": "Grock",
+   "role": "Tank",
+   "counters": [
+    "Karrie",
+    "Valir",
+    "Lunox"
+   ],
+   "strong_vs": [
+    "Marksman tanpa dash",
+    "Mage burst"
+   ],
+   "tips": [
+    "Jauhi tembok agar shield-nya tidak aktif; kiting terus."
+   ]
+  },
+  {
+   "name": "Chou",
+   "role": "Fighter",
+   "counters": [
+    "Khufra",
+    "Diggie",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Ling",
+    "Hayabusa"
+   ],
+   "tips": "Jangan 1v1 dekat turret musuh; bait ulti tendangannya lalu balas."
+  },
+  {
+   "name": "Yu Zhong",
+   "role": "Fighter",
+   "counters": [
+    "Valir",
+    "Karrie",
+    "Esmeralda"
+   ],
+   "strong_vs": [
+    "Tank tebal",
+    "Fighter jarak dekat"
+   ],
+   "tips": "Beli anti-heal (Dominance Ice/Necklace) dan jangan adu pukul saat pasifnya penuh."
+  },
+  {
+   "name": "Paquito",
+   "role": "Fighter",
+   "counters": [
+    "Khufra",
+    "Phoveus",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage tanpa dash"
+   ],
+   "tips": "Hindari combo saat stack-nya penuh; jaga jarak setelah dia dash."
+  },
+  {
+   "name": "Lapu-Lapu",
+   "role": "Fighter",
+   "counters": [
+    "Valir",
+    "Esmeralda",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Fighter jarak dekat",
+    "Tank"
+   ],
+   "tips": "Kiting saat dia mode pedang besar; anti-heal membantu."
+  },
+  {
+   "name": "X.Borg",
+   "role": "Fighter",
+   "counters": [
+    "Lunox",
+    "Karrie",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter tebal"
+   ],
+   "tips": "Hancurkan armor-nya dari jauh, jangan berdiri di semburan apinya."
+  },
+  {
+   "name": "Terizla",
+   "role": "Fighter",
+   "counters": [
+    "Valir",
+    "Lylia",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Fighter jarak dekat",
+    "Assassin masuk"
+   ],
+   "tips": "Hindari area ultinya, serang setelah skill-nya habis."
+  },
+  {
+   "name": "Fanny",
+   "role": "Assassin",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Chou"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage tanpa CC"
+   ],
+   "tips": "Ambil buff birunya, pasang CC di jalur kabelnya, jangan sendirian di jungle."
+  },
+  {
+   "name": "Ling",
+   "role": "Assassin",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Kaja"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Jaga buff biru, CC saat dia turun dari tembok."
+  },
+  {
+   "name": "Hayabusa",
+   "role": "Assassin",
+   "counters": [
+    "Saber",
+    "Chou",
+    "Khufra"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage burst"
+   ],
+   "tips": "Berdiri dekat minion/tim saat ultinya agar damage terbagi."
+  },
+  {
+   "name": "Lancelot",
+   "role": "Assassin",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Phoveus"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Bait dash-nya, CC setelah imun skill 2-nya lewat."
+  },
+  {
+   "name": "Gusion",
+   "role": "Assassin",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Diggie"
+   ],
+   "strong_vs": [
+    "Mage",
+    "Marksman"
+   ],
+   "tips": "Jangan diam lurus; beli Winter Truncheon/Immortality, CC saat dia masuk."
+  },
+  {
+   "name": "Karina",
+   "role": "Assassin",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Jangan beri kill gratis awal; CC dan burst saat dia muncul."
+  },
+  {
+   "name": "Saber",
+   "role": "Assassin",
+   "counters": [
+    "Diggie",
+    "Winter Truncheon",
+    "Tank tebal"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Ling",
+    "Marksman"
+   ],
+   "tips": "Beli item imun/Immortality, jangan jalan sendirian tanpa vision."
+  },
+  {
+   "name": "Helcurt",
+   "role": "Assassin",
+   "counters": [
+    "Diggie",
+    "Khufra",
+    "Rafaela"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Saat layar gelap, mundur ke turret dan berkumpul dengan tim."
+  },
+  {
+   "name": "Kagura",
+   "role": "Mage",
+   "counters": [
+    "Lancelot",
+    "Hayabusa",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage jarak jauh"
+   ],
+   "tips": "Pancing payungnya terlempar, baru masuk; jangan lurus sejajar payung."
+  },
+  {
+   "name": "Valir",
+   "role": "Mage",
+   "counters": [
+    "Lancelot",
+    "Hayabusa",
+    "Fanny"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter masuk"
+   ],
+   "tips": "Masuk dari samping setelah knockback-nya terpakai."
+  },
+  {
+   "name": "Lylia",
+   "role": "Mage",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Saber"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter tebal"
+   ],
+   "tips": "Burst sebelum dia pakai ulti kabur; bait ultinya dulu."
+  },
+  {
+   "name": "Esmeralda",
+   "role": "Mage",
+   "counters": [
+    "Valir",
+    "Lunox",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Beli anti-shield/anti-heal, jangan adu lama saat shield-nya tebal."
+  },
+  {
+   "name": "Lunox",
+   "role": "Mage",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Saber"
+   ],
+   "strong_vs": [
+    "Tank tebal",
+    "Fighter"
+   ],
+   "tips": "Burst cepat sebelum mode gelapnya menguras HP tim."
+  },
+  {
+   "name": "Pharsa",
+   "role": "Mage",
+   "counters": [
+    "Hayabusa",
+    "Ling",
+    "Fanny"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Dekati saat dia ulti (tidak bisa bergerak), jangan berkumpul di hujan ultinya."
+  },
+  {
+   "name": "Xavier",
+   "role": "Mage",
+   "counters": [
+    "Fanny",
+    "Ling",
+    "Hayabusa"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Mage jarak jauh"
+   ],
+   "tips": "Dekati dia, jangan adu poke jarak jauh; hindari garis ultinya."
+  },
+  {
+   "name": "Kadita",
+   "role": "Mage",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Hindari genangan skill 2-nya, CC setelah dia keluar dari ulti."
+  },
+  {
+   "name": "Miya",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Hayabusa",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Incar duluan sebelum late game; jangan biarkan farming bebas."
+  },
+  {
+   "name": "Layla",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Fanny",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Marksman jarak pendek"
+   ],
+   "tips": "Dekati dan burst, jangkauannya jauh tapi tidak punya dash."
+  },
+  {
+   "name": "Wanwan",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Khufra",
+    "Kaja"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Jangan beri dia membuka semua weakness; CC keras menghentikan ultinya."
+  },
+  {
+   "name": "Karrie",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Hayabusa",
+    "Lancelot"
+   ],
+   "strong_vs": [
+    "Tank tebal",
+    "Fighter"
+   ],
+   "tips": "Burst cepat, jangan adu lama; dia penghancur tank."
+  },
+  {
+   "name": "Brody",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Lancelot",
+    "Hayabusa"
+   ],
+   "strong_vs": [
+    "Fighter",
+    "Tank"
+   ],
+   "tips": "Masuk setelah stack-nya kosong; jangan kena poke terus."
+  },
+  {
+   "name": "Beatrix",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Fanny",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Perhatikan senjata yang dipakai; dekati saat shotgun/sniper belum siap."
+  },
+  {
+   "name": "Melissa",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Hayabusa",
+    "Pharsa"
+   ],
+   "strong_vs": [
+    "Fighter masuk",
+    "Assassin jarak dekat"
+   ],
+   "tips": "Jangan masuk saat boneka ultinya aktif; serang dari luar jangkauan."
+  },
+  {
+   "name": "Ixia",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Ling",
+    "Hayabusa"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter berkumpul"
+   ],
+   "tips": "Jangan berkumpul sejajar; incir sebelum ultinya menyapu tim."
+  },
+  {
+   "name": "Angela",
+   "role": "Support",
+   "counters": [
+    "Diggie",
+    "Valir",
+    "Lolita"
+   ],
+   "strong_vs": [
+    "Assassin masuk",
+    "Fighter"
+   ],
+   "tips": "Incar Angela-nya, bukan hero yang dia masuki; anti-heal membantu."
+  },
+  {
+   "name": "Estes",
+   "role": "Support",
+   "counters": [
+    "Valir",
+    "Baxia",
+    "Lunox"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Beli anti-heal wajib; fokus Estes duluan saat war."
+  },
+  {
+   "name": "Rafaela",
+   "role": "Support",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Saber"
+   ],
+   "strong_vs": [
+    "Fighter",
+    "Tank"
+   ],
+   "tips": "Burst Rafaela yang tipis; hindari stun ultinya dengan menyebar."
+  },
+  {
+   "name": "Diggie",
+   "role": "Support",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Saber"
+   ],
+   "strong_vs": [
+    "Tigreal",
+    "Atlas",
+    "Franco"
+   ],
+   "tips": "Incar Diggie sebelum war agar ulti anti-CC-nya tidak menyelamatkan timnya."
+  },
+  {
+   "name": "Mathilda",
+   "role": "Support",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "CC saat dia mengantar teman; jangan kejar masuk turret."
+  },
+  {
+   "name": "Floryn",
+   "role": "Support",
+   "counters": [
+    "Hayabusa",
+    "Lancelot",
+    "Valir"
+   ],
+   "strong_vs": [
+    "Fighter",
+    "Tank"
+   ],
+   "tips": "Anti-heal dan incar Floryn yang selalu di belakang."
+  },
+  {
+   "name": "Kaja",
+   "role": "Support",
+   "counters": [
+    "Diggie",
+    "Valir",
+    "Tank tebal"
+   ],
+   "strong_vs": [
+    "Fanny",
+    "Ling",
+    "Marksman"
+   ],
+   "tips": "Jangan sendirian dekat Kaja level 4; purify membantu lepas tarikannya."
+  },
+  {
+   "name": "Lolita",
+   "role": "Support",
+   "counters": [
+    "Valir",
+    "Lunox",
+    "Karrie"
+   ],
+   "strong_vs": [
+    "Marksman proyektil",
+    "Mage proyektil"
+   ],
+   "tips": "Serang dengan skill non-proyektil; bait shield-nya dulu."
+  },
+  {
+   "name": "Zilong",
+   "role": "Fighter",
+   "counters": [
+    "Khufra",
+    "Saber",
+    "Chou"
+   ],
+   "strong_vs": [
+    "Marksman",
+    "Mage"
+   ],
+   "tips": "Jangan split push tanpa vision; CC menghentikan larinya."
+  },
+  {
+   "name": "Alucard",
+   "role": "Fighter",
+   "counters": [
+    "Valir",
+    "Khufra",
+    "Baxia"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter"
+   ],
+   "tips": "Anti-heal wajib, jangan adu pukul saat ultinya aktif."
+  },
+  {
+   "name": "Granger",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Fanny",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Mage"
+   ],
+   "tips": "Dekati dia; peluru terakhirnya paling sakit, hindari garis tembaknya."
+  },
+  {
+   "name": "Hanabi",
+   "role": "Marksman",
+   "counters": [
+    "Saber",
+    "Hayabusa",
+    "Ling"
+   ],
+   "strong_vs": [
+    "Tank",
+    "Fighter berkumpul"
+   ],
+   "tips": "Incar duluan, shield-nya hilang kena damage; jangan berkumpul."
+  }
+ ],
+ "events": [
+  {
+   "name": "Friend Fest x Avatar: The Last Airbender",
+   "date": "4 Des 2026 – 17 Jan 2027",
+   "reward": "Skin gratis Zilong “Aang” (tukar Friend Coin mulai 16 Des), border, efek spawn",
+   "status": "Resmi"
+  },
+  {
+   "name": "Main Bareng Teman (Team Gathering)",
+   "date": "11 Des 2026 – 4 Jan 2027",
+   "reward": "Skin Special Faramis “Starseer Bishop”",
+   "status": "Resmi"
+  },
+  {
+   "name": "Main Pertandingan untuk Skin Natan",
+   "date": "18 Des 2026 – 17 Jan 2027",
+   "reward": "Skin Elite Natan “Tempus Admiral”",
+   "status": "Resmi"
+  },
+  {
+   "name": "Season 43 + Hero Baru Dori",
+   "date": "16 Des 2026",
+   "reward": "Season baru, hero mage Dori, skin season",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Kadita “Katara” (Lucky Flip)",
+   "date": "Perkiraan 24 Des 2026",
+   "reward": "Skin kolaborasi Kadita “Katara”",
+   "status": "Bocoran"
+  },
+  {
+   "name": "StarLight Desember: Suyou “Frostblade Duelist”",
+   "date": "1 – 31 Des 2026",
+   "reward": "Skin StarLight Suyou",
+   "status": "Resmi"
+  },
+  {
+   "name": "Zodiac Summon: Martis “Capricorn”",
+   "date": "22 Des 2026 – 19 Jan 2027",
+   "reward": "Skin Zodiac Martis, diskon 30% minggu pertama",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Lightborn Stellar Summon",
+   "date": "Mulai 18 Des 2026",
+   "reward": "Draw skin Lightborn (Tigreal, Alucard, Fanny, Harith, Granger)",
+   "status": "Bocoran"
+  },
+  {
+   "name": "M8 World Championship",
+   "date": "Wild Card mulai 17 Des 2026, Grand Final 23 Jan 2027",
+   "reward": "M8 Pass dan skin M8 (detail belum resmi)",
+   "status": "Resmi"
+  },
+  {
+   "name": "Freya M8 Pass",
+   "date": "Rumor 1 Jan 2027",
+   "reward": "Skin M8 Freya, Prime di level 75 (klaim komunitas)",
+   "status": "Rumor"
+  },
+  {
+   "name": "StarLight Januari: Lukas “Wildfang Reckoner”",
+   "date": "Januari 2027 (preview test server)",
+   "reward": "Skin StarLight Lukas",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Exquisite Collection Januari: Ixia “Gilded Warden”",
+   "date": "Januari 2027",
+   "reward": "Skin Collector Ixia",
+   "status": "Bocoran"
+  }
+ ],
+ "sky": {
+  "updated": "2026-12-18",
+  "note": "Jadwal wax dihitung otomatis dari jam HP memakai zona Sky America/Los_Angeles (PST/PDT), ditampilkan dalam WIB.",
+  "events": [
+   {
+    "name": "🕯️ Days of Feast (Pasar Musim Dingin)",
+    "date": "18 Des 2026 15:00 WIB – 8 Jan 2027 14:59 WIB",
+    "desc": "Winter market dekat Village of Dreams, Present Wall berhadiah, snowball fight & snowboard. (18 Des–7 Jan waktu Sky/PST)",
+    "status": "Resmi"
+   },
+   {
+    "name": "👻 Traveling Spirit: Timid Bookworm",
+    "date": "17 Des 2026 15:00 WIB – 21 Des 2026 14:59 WIB",
+    "desc": "Kunjungi Traveling Spirit di Home/Aviary sebelum pergi. Siapkan candle untuk node tree-nya.",
+    "status": "Resmi"
+   },
+   {
+    "name": "🌊 Season of Pearl berakhir",
+    "date": "Berakhir 1 Jan 2027 14:59 WIB",
+    "desc": "Selesaikan quest Old Angler & belanjakan Seasonal Candle sebelum season berakhir 31 Des waktu Sky.",
+    "status": "Resmi"
+   },
+   {
+    "name": "🌋 Community Eden Run",
+    "date": "19 Des 2026 08:00 WIB",
+    "desc": "Eden run komunitas dengan Festival Tech (18 Des 17:00 PST).",
+    "status": "Resmi"
+   },
+   {
+    "name": "🎆 Kembang Api Tahun Baru",
+    "date": "31 Des 2026 17:00 WIB – 1 Jan 2027 19:00 WIB, tiap jam",
+    "desc": "Di Aviary Village & Home, mengikuti pergantian tahun dunia (31 Des 02:00 PST – 1 Jan 04:00 PST).",
+    "status": "Resmi"
+   },
+   {
+    "name": "👻 Traveling Spirit (akhir tahun)",
+    "date": "31 Des 2026 15:00 WIB – 4 Jan 2027 14:59 WIB",
+    "desc": "Nama spirit belum diumumkan resmi saat data ini dibuat.",
+    "status": "Resmi"
+   },
+   {
+    "name": "🎁 Days of Giving + Radiance Event",
+    "date": "Selesai 18 Des 2026 14:59 WIB",
+    "desc": "Event 4–17 Des waktu Sky sudah berakhir.",
+    "status": "Resmi"
+   }
+  ],
+  "daily": {
+   "title": "📜 Daily Mission Hari Ini",
+   "note": "Misi spesifik hari ini tidak bisa diverifikasi dari luar game, jadi tidak dikarang di sini. Ambil misi dari Quest Giver/Return Shrine di Home atau Aviary Village, lalu ketuk pojok kiri atas layar untuk melihat daftar & progres. Selesaikan dan klaim sebelum Daily Reset.",
+   "quests": [
+    "1) Social — aktivitas bareng teman/pemain lain (emote, duduk, kirim gift, dll.)",
+    "2) Seasonal — tugas sesuai tema season aktif (Season of Pearl)",
+    "3) Ecology — interaksi dunia/makhluk (cahaya berwarna, tanaman gelap, hewan, dll.)",
+    "4) Spirit — temui/relive memori salah satu Spirit",
+    "Hadiah: 1 Seasonal Candle per misi (4/hari) + 1 dari 4 cluster cahaya musiman di realm hari itu."
+   ]
+  }
+ }
+}
