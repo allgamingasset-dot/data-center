@@ -1,7 +1,7 @@
 {
- "version": "2.2",
+ "version": "2.3",
  "patch": "Season 43 · Patch 2.2.38 (Des 2026)",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "heroes": [
   {
    "name": "Akai",
@@ -2550,7 +2550,7 @@
   }
  ],
  "sky": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Jadwal wax dihitung otomatis dari jam HP memakai zona Sky America/Los_Angeles (PST/PDT), ditampilkan dalam WIB.",
   "events": [
    {
@@ -2597,59 +2597,58 @@
    }
   ],
   "daily": {
-   "title": "📜 Misi Harian Sky — 18 Des 2026",
-   "date": "2026-12-18",
-   "realm": "Vault of Knowledge",
+   "title": "📜 Misi Harian Sky — 19 Des 2026",
+   "date": "2026-12-19",
+   "realm": "Daylight Prairie",
    "verified": true,
-   "note": "✅ Terverifikasi hari ini (18 Des 2026, realm Vault of Knowledge) dari panduan komunitas Sky COTL Infographics Database. Hari Sky mulai 15:00 WIB dan reset 15:00 WIB besoknya. Ambil misi dulu dari Quest Giver/Return Shrine di Home atau Aviary Village, ketuk pojok kiri atas layar untuk cek progres, lalu klaim hadiahnya di tempat yang sama sebelum reset. Di bawah misi hari ini ada panduan umum per jenis misi.",
-   "reward": "1 Seasonal Candle per misi (total 4) + 1 Seasonal Candle dari mengumpulkan 4 cluster cahaya musiman di Vault of Knowledge (pintu masuk, lantai 1 elevator, lantai 2). Season aktif: Season of Pearl.",
+   "note": "✅ Terverifikasi hari ini (19 Des 2026, realm Daylight Prairie) dari menu Daily Quests in-game yang ditampilkan video komunitas 19 Des 2026. Hari Sky mulai 15:00 WIB dan reset 15:00 WIB besoknya. Ambil misi dulu dari Quest Giver/Return Shrine di Home atau Aviary Village, ketuk pojok kiri atas layar untuk cek progres, lalu klaim hadiahnya di tempat yang sama sebelum reset. Di bawah misi hari ini ada panduan umum per jenis misi.",
+   "reward": "1 Seasonal Candle per misi (total 4) + 1 Seasonal Candle dari mengumpulkan 4 cluster cahaya musiman di Daylight Prairie (rotasi 2, area awal realm: Prairie Rest/Butterfly Fields). Season aktif: Season of Pearl.",
    "quests": [
     {
-     "type": "Spirit",
-     "title": "Relive a Spirit's memory (hidupkan kembali memori Spirit mana pun)",
-     "location": "Vault of Knowledge — Spirit mana saja di realm ini",
+     "type": "Ecology",
+     "title": "Meditate in Butterfly Fields (meditasi di Butterfly Fields)",
+     "location": "Daylight Prairie — Butterfly Fields, shrine meditasi di depan gua Butterfly Charmer (kubah batu besar di kiri)",
      "steps": [
-      "Masuk portal Vault of Knowledge dari Home/Aviary.",
-      "Cari Spirit yang belum/sudah pernah kamu relive (ikon Spirit biru/oranye).",
-      "Nyalakan lilin di dekat Spirit untuk memulai memori.",
-      "Ikuti cahaya memori dan kumpulkan fragmennya sampai selesai.",
-      "Di akhir, ketuk ikon emote Spirit untuk menyelesaikan relive."
+      "Masuk portal Daylight Prairie dari Home/Aviary, turun ke Butterfly Fields.",
+      "Pergi ke kubah batu besar di sisi kiri (tempat Butterfly Charmer).",
+      "Cari lingkaran meditasi di depan gua itu, duduk/meditasi di sana.",
+      "Tunggu sampai animasi selesai dan notifikasi misi muncul."
+     ],
+     "reward": "1 Seasonal Candle"
+    },
+    {
+     "type": "Social",
+     "title": "Bow at a player (membungkuk/bow ke pemain lain)",
+     "location": "Di mana saja ada pemain lain — paling cepat di Home, Aviary, atau Prairie Rest",
+     "steps": [
+      "Dekati pemain lain sampai cukup dekat.",
+      "Buka menu emote dan pakai emote Bow (membungkuk) menghadap pemain itu.",
+      "Misi selesai setelah emote bow dilakukan ke pemain."
+     ],
+     "reward": "1 Seasonal Candle"
+    },
+    {
+     "type": "Spirit",
+     "title": "Relive Stretching Guru's memory (hidupkan kembali memori Stretching Guru)",
+     "location": "Daylight Prairie — Prairie Caves, gua tengah besar, di bukit bertingkat sebelah kiri saat masuk dari Butterfly Fields",
+     "steps": [
+      "Dari Butterfly Fields, masuk gerbang kiri menuju Prairie Caves.",
+      "Di gua tengah besar, naik bukit bertingkat di sebelah kiri untuk menemukan Stretching Guru.",
+      "Nyalakan Spirit untuk memulai memori; ini memori tipe carry dengan 6 fragmen.",
+      "Bawa cahaya memori mengikuti gerakannya menyeberangi gua dan naik lereng seberang (sebagian fragmen perlu terbang sambil membawa cahaya).",
+      "Memori berakhir di luar terowongan menuju Cozy Hideout; ketuk ikon emote Yoga di akhir untuk menyelesaikan."
      ],
      "reward": "1 Seasonal Candle"
     },
     {
      "type": "Ecology",
-     "title": "Admire the sapling (kagumi sapling/pohon kecil bercahaya)",
-     "location": "Vault of Knowledge — dekat pintu masuk Repository of Refuge, di samping chat bench",
+     "title": "Visit the cozy hideout in Prairie Caves (kunjungi cozy hideout di Prairie Caves)",
+     "location": "Daylight Prairie — Prairie Caves, area campfire/hideout lewat terowongan kecil di kanan setelah menyeberangi danau awan",
      "steps": [
-      "Masuk Vault of Knowledge, naik ke lantai 1 (area elevator).",
-      "Pergi ke sisi kiri menuju tangga Repository of Refuge.",
-      "Sapling bercahaya ada di dekat chat bench di area itu.",
-      "Berdiri atau duduk di dekat sapling sekitar 60 detik sampai notifikasi misi selesai muncul."
-     ],
-     "reward": "1 Seasonal Candle"
-    },
-    {
-     "type": "Spirit",
-     "title": "Relive Praying Acolyte's memory",
-     "location": "Vault of Knowledge lantai 1 — di balik pintu 4 pemain (butuh emote Telekinesis), kanan elevator lilin",
-     "steps": [
-      "Masuk Vault of Knowledge, jangan naik elevator dulu; pergi ke kanan elevator di lantai 1.",
-      "Temukan pintu dengan 4 berlian di lantai; butuh 4 pemain yang punya emote Telekinesis untuk membukanya bersamaan.",
-      "Masuk area makam di balik pintu, Praying Acolyte ada di sana.",
-      "Nyalakan Spirit dan ikuti 5 fragmen memorinya: ia berdoa di makam dan menaruh lilin, berakhir di tebing menghadap area makam.",
-      "Ketuk ikon emote Pray di akhir untuk menyelesaikan."
-     ],
-     "reward": "1 Seasonal Candle"
-    },
-    {
-     "type": "Seasonal",
-     "title": "Forge a candle (tempa/buat 1 lilin)",
-     "location": "Di mana saja — paling cepat sambil farming wax",
-     "steps": [
-      "Kumpulkan wax (bola cahaya) dari lilin, tanaman gelap, Grandma/Turtle/Geyser, atau candle run biasa sampai meter lilin di pojok kiri atas penuh.",
-      "Ketuk ikon lilin untuk menempa/claim candle sampai animasinya jalan.",
-      "Misi selesai otomatis setelah 1 lilin berhasil ditempa hari ini."
+      "Dari Butterfly Fields, masuk gerbang kiri menuju Prairie Caves.",
+      "Seberangi danau awan di dalam gua.",
+      "Naik lewat terowongan kecil di sisi kanan menuju area campfire (cozy hideout).",
+      "Masuk ke area hideout sampai notifikasi misi selesai muncul. Sekalian bisa digabung dengan misi Stretching Guru karena masih di Prairie Caves."
      ],
      "reward": "1 Seasonal Candle"
     }
@@ -2697,8 +2696,8 @@
     }
    ],
    "sources": [
-    "Panduan komunitas Sky COTL Infographics Database, diposting 18 Des 2026 (daftar 4 misi + lokasi seasonal candle Vault)",
-    "Sky Wiki (Fandom): Praying Acolyte & sapling Vault of Knowledge",
+    "Video komunitas 19 Des 2026 menampilkan menu Daily Quests in-game: Meditate in Butterfly Fields, Bow at a player, Relive Stretching Guru's memory, Visit the cozy hideout in Prairie Caves (youtube.com/shorts/tHj1GYtmRSQ)",
+    "Sky Wiki (Fandom): Season of Pearl — rotasi Seasonal Candle 19 Des di Daylight Prairie rotasi 2; Stretching Guru di Prairie Caves",
     "Help Center resmi TGC: 4 jenis daily quest & hadiah Seasonal Candle"
    ]
   }
