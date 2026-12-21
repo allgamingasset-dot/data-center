@@ -1,7 +1,7 @@
 {
- "version": "2.4",
+ "version": "2.5",
  "patch": "Season 43 · Patch 2.2.38 (Des 2026)",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "heroes": [
   {
    "name": "Akai",
@@ -2497,8 +2497,8 @@
   {
    "name": "Season 43 + Hero Baru Dori",
    "date": "16 Des 2026",
-   "reward": "Season baru, hero mage Dori, skin season",
-   "status": "Bocoran"
+   "reward": "Season 43 “Whimsical Tour”, hero mage Dori, skin season Khufra, tukar Mythic Valentina “Jewel of Envy”",
+   "status": "Resmi"
   },
   {
    "name": "Kadita “Katara” (Lucky Flip)",
@@ -2526,19 +2526,19 @@
   },
   {
    "name": "M8 World Championship",
-   "date": "Wild Card mulai 17 Des 2026, Grand Final 23 Jan 2027",
-   "reward": "M8 Pass dan skin M8 (detail belum resmi)",
+   "date": "Wild Card selesai 20 Des 2026, Swiss Stage 3–10 Jan 2027 Istanbul, Grand Final 23 Jan 2027",
+   "reward": "Turnamen M8; wakil Indonesia Bigetron by Vitality & NAVI di Swiss Stage",
    "status": "Resmi"
   },
   {
-   "name": "Freya M8 Pass",
-   "date": "Rumor 1 Jan 2027",
-   "reward": "Skin M8 Freya, Prime di level 75 (klaim komunitas)",
-   "status": "Rumor"
+   "name": "M8 Pass: Freya “Ardent Blaze”",
+   "date": "1 Jan 2027",
+   "reward": "Skin M8 Freya “Ardent Blaze”, Prime “Blaze of Dawn” (level 75), Alpha “Nazar Sentinel”; harga 399/699 Diamond masih bocoran",
+   "status": "Resmi"
   },
   {
    "name": "StarLight Januari: Lukas “Wildfang Reckoner”",
-   "date": "Januari 2027 (preview test server)",
+   "date": "Perkiraan 1 Jan 2027",
    "reward": "Skin StarLight Lukas",
    "status": "Bocoran"
   },
@@ -2547,10 +2547,52 @@
    "date": "Januari 2027",
    "reward": "Skin Collector Ixia",
    "status": "Bocoran"
+  },
+  {
+   "name": "Minggu Natal (Christmas Week)",
+   "date": "22 – 31 Des 2026",
+   "reward": "Event gift box Natal (detail belum diumumkan Moonton)",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Bang Bang Mode (mode 5v5 baru)",
+   "date": "Mulai 24 Des 2026",
+   "reward": "Mode 5v5 cepat tanpa batas role, varian mingguan Overdrive/Skill Draft, duel Golem di menit 10",
+   "status": "Resmi"
+  },
+  {
+   "name": "Exquisite Collection Desember: Lylia “Dragon Charmer”",
+   "date": "1 – 31 Des 2026",
+   "reward": "Draw skin Collector Lylia",
+   "status": "Resmi"
+  },
+  {
+   "name": "Undang Kembali Teman (Call Back Friends)",
+   "date": "4 Des 2026 – 2 Jan 2027",
+   "reward": "Skin Epic pilihan dari rangkaian Friend Fest",
+   "status": "Resmi"
+  },
+  {
+   "name": "Annual StarLight Aldous “Oni Kabuto”",
+   "date": "Akhir Des 2026 (perkiraan)",
+   "reward": "Skin StarLight Tahunan Aldous, terlihat di Advance Server",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Event M8: Eudora “Lightning’s Advent”",
+   "date": "Perkiraan 1 Jan 2027",
+   "reward": "Skin Eudora gratis lewat tugas event M8",
+   "status": "Bocoran"
+  },
+  {
+   "name": "Resale KOF (KOF Bingo)",
+   "date": "Januari 2027, tanggal belum pasti",
+   "reward": "9 skin King of Fighters lama diperkirakan kembali lewat KOF Bingo",
+   "status": "Bocoran"
   }
  ],
  "sky": {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "Jadwal wax dihitung otomatis dari jam HP memakai zona Sky America/Los_Angeles (PST/PDT), ditampilkan dalam WIB.",
   "events": [
    {
@@ -2562,19 +2604,13 @@
    {
     "name": "👻 Traveling Spirit: Timid Bookworm",
     "date": "17 Des 2026 15:00 WIB – 21 Des 2026 14:59 WIB",
-    "desc": "Kunjungi Traveling Spirit di Home/Aviary sebelum pergi. Siapkan candle untuk node tree-nya.",
+    "desc": "Berakhir HARI INI 21 Des 14:59 WIB. Kunjungi Traveling Spirit di Home/Aviary sebelum pergi; siapkan candle untuk node tree-nya.",
     "status": "Resmi"
    },
    {
     "name": "🌊 Season of Pearl berakhir",
     "date": "Berakhir 1 Jan 2027 14:59 WIB",
     "desc": "Selesaikan quest Old Angler & belanjakan Seasonal Candle sebelum season berakhir 31 Des waktu Sky.",
-    "status": "Resmi"
-   },
-   {
-    "name": "🌋 Community Eden Run",
-    "date": "19 Des 2026 08:00 WIB",
-    "desc": "Eden run komunitas dengan Festival Tech (18 Des 17:00 PST).",
     "status": "Resmi"
    },
    {
@@ -2587,12 +2623,6 @@
     "name": "👻 Traveling Spirit (akhir tahun)",
     "date": "31 Des 2026 15:00 WIB – 4 Jan 2027 14:59 WIB",
     "desc": "Nama spirit belum diumumkan resmi saat data ini dibuat.",
-    "status": "Resmi"
-   },
-   {
-    "name": "🎁 Days of Giving + Radiance Event",
-    "date": "Selesai 18 Des 2026 14:59 WIB",
-    "desc": "Event 4–17 Des waktu Sky sudah berakhir.",
     "status": "Resmi"
    }
   ],
