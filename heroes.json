@@ -1,2734 +1,2733 @@
 {
- "version": "2.5",
- "patch": "Season 43 · Patch 2.2.38 (Des 2026)",
- "updated": "2026-12-21",
- "heroes": [
-  {
-   "name": "Akai",
-   "role": "Tank",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Lancelot"
-   ],
-   "tips": "Simpan skill kabur untuk lepas dari putaran ultinya di tembok."
-  },
-  {
-   "name": "Alice",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Mid"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Tank"
-   ],
-   "tips": "Anti-heal wajib; jangan adu lama di area ultinya."
-  },
-  {
-   "name": "Atlas",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Miya",
-    "Layla",
-    "Hanabi"
-   ],
-   "tips": "Jaga jarak dari Fatal Links, jangan gerombol di satu titik."
-  },
-  {
-   "name": "Barats",
-   "role": "Tank",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "EXP"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Lunox"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Jangan beri stack Detona; serang setelah dia membesar dan skill habis."
-  },
-  {
-   "name": "Baxia",
-   "role": "Tank",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Roam"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Esmeralda"
-   ],
-   "strong_vs": [
-    "Fighter sustain",
-    "Healer"
-   ],
-   "tips": "Anti-heal membantumu; hindari jalur roda ultinya."
-  },
-  {
-   "name": "Belerick",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Lunox"
-   ],
-   "strong_vs": [
-    "Marksman attack speed",
-    "Fighter"
-   ],
-   "tips": "Jangan pukul terus saat pasifnya memantul; serang dengan burst magic."
-  },
-  {
-   "name": "Carmilla",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "EXP"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Assassin masuk"
-   ],
-   "tips": "Jangan berdekatan dengan rekan saat ultinya aktif agar damage tidak menyebar."
-  },
-  {
-   "name": "Chip",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Marksman tanpa dash"
-   ],
-   "tips": "Hindari portalnya saat war; jangan berkumpul di titik teleport."
-  },
-  {
-   "name": "Edith",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Karrie",
-    "Lunox",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Tank tebal",
-    "Fighter"
-   ],
-   "tips": "Kiting saat dia mode Phylax; burst setelah ultinya habis."
-  },
-  {
-   "name": "Franco",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Wanwan",
-    "Kagura"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Hayabusa"
-   ],
-   "tips": "Bergerak zig-zag, jangan diam di semak; hook-nya mudah dihindari dengan dash."
-  },
-  {
-   "name": "Fredrinn",
-   "role": "Tank",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "EXP"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Esmeralda"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Assassin masuk"
-   ],
-   "tips": "Beli anti-heal dan jangan adu lama saat energinya penuh."
-  },
-  {
-   "name": "Gatotkaca",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman berkumpul",
-    "Fighter"
-   ],
-   "tips": "Jangan berkumpul saat ultinya siap; sebar posisi tim."
-  },
-  {
-   "name": "Gloo",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Karrie",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage tanpa dash"
-   ],
-   "tips": "Jangan biarkan stack menempel; jaga jarak dan bersihkan dengan purify."
-  },
-  {
-   "name": "Grock",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "EXP"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Lunox"
-   ],
-   "strong_vs": [
-    "Marksman tanpa dash",
-    "Mage burst"
-   ],
-   "tips": [
-    "Jauhi tembok agar shield-nya tidak aktif; kiting terus."
-   ]
-  },
-  {
-   "name": "Hilda",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "EXP"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Esmeralda"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Cek semak, shield-nya aktif di rumput; anti-heal dan kiting."
-  },
-  {
-   "name": "Hylos",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Karrie",
-    "Lunox",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Assassin"
-   ],
-   "tips": "Jangan berdiri di area slow-nya; kiting dari jarak jauh."
-  },
-  {
-   "name": "Johnson",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Marksman tanpa dash",
-    "Mage"
-   ],
-   "tips": "Dengar suara mobilnya, jangan jalan lurus di lane; purify saat tertabrak."
-  },
-  {
-   "name": "Khufra",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Lylia",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Lancelot",
-    "Wanwan"
-   ],
-   "tips": "Bait Bouncing Ball dulu sebelum dash masuk; serang dari jarak jauh."
-  },
-  {
-   "name": "Masha",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Karrie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Kiting dan CC beruntun; jangan 1v1 saat bar HP-nya masih banyak."
-  },
-  {
-   "name": "Minotaur",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Assassin masuk"
-   ],
-   "tips": "Jangan berkumpul saat rage-nya penuh; bait ulti lompatannya."
-  },
-  {
-   "name": "Tigreal",
-   "role": "Tank",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Xavier"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Lancelot",
-    "Hayabusa"
-   ],
-   "tips": "Jangan berkumpul saat ultinya siap; simpan purify/ulti Diggie untuk membatalkan Implosion."
-  },
-  {
-   "name": "Uranus",
-   "role": "Tank",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Karrie",
-    "Esmeralda",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Tank"
-   ],
-   "tips": "Beli anti-heal Necklace/Dominance dan jangan kejar saat regenerasinya aktif."
-  },
-  {
-   "name": "Aldous",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jangan beri stack gratis; berkumpul saat ultinya mengunci target."
-  },
-  {
-   "name": "Alpha",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Anti-heal; hindari garis skill-nya dan jangan adu sustain."
-  },
-  {
-   "name": "Alucard",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Baxia"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Anti-heal wajib, jangan adu pukul saat ultinya aktif."
-  },
-  {
-   "name": "Argus",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter"
-   ],
-   "tips": "Jangan pukul saat ultinya aktif, kiting sampai imunnya habis."
-  },
-  {
-   "name": "Arlott",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Diggie",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jangan beri mark untuk dash beruntun; sebar posisi."
-  },
-  {
-   "name": "Aulus",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Incar sebelum stack-nya penuh di late game; CC saat ulti."
-  },
-  {
-   "name": "Badang",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter jarak dekat"
-   ],
-   "tips": "Jangan dekat tembok; purify untuk lepas dari ultinya."
-  },
-  {
-   "name": "Balmond",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Assassin"
-   ],
-   "tips": "Jangan berkumpul saat ultinya siap; kiting putarannya."
-  },
-  {
-   "name": "Bane",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Jangan berdiri sejajar ultinya; anti-heal untuk sustain-nya."
-  },
-  {
-   "name": "Benedetta",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Phoveus",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Bait skill imunnya dulu, baru CC; jangan lurus sejajar ultinya."
-  },
-  {
-   "name": "Chou",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Khufra",
-    "Diggie",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Hayabusa"
-   ],
-   "tips": "Jangan 1v1 dekat turret musuh; bait ulti tendangannya lalu balas."
-  },
-  {
-   "name": "Cici",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter tebal"
-   ],
-   "tips": "Jangan biarkan dia melompat bebas; CC keras menghentikan mobilitasnya."
-  },
-  {
-   "name": "Dyrroth",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter tebal"
-   ],
-   "tips": "Jangan adu pukul saat lifestealnya aktif; burst dari jauh."
-  },
-  {
-   "name": "Freya",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter"
-   ],
-   "tips": "CC beruntun dan kiting saat ultinya aktif."
-  },
-  {
-   "name": "Guinevere",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Hindari lompatan skill 2-nya; purify saat terangkat."
-  },
-  {
-   "name": "Jawhead",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jaga jarak agar tidak dilempar ke timnya; purify bila perlu."
-  },
-  {
-   "name": "Julian",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Mid"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Bait skill enhanced-nya, lalu balas saat cooldown."
-  },
-  {
-   "name": "Kalea",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Marksman"
-   ],
-   "tips": "Hindari tendangan ke tembok; jaga jarak dari area airnya."
-  },
-  {
-   "name": "Khaleed",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Marksman"
-   ],
-   "tips": "Anti-heal dan hindari area pasirnya; bait ulti dash-nya."
-  },
-  {
-   "name": "Lapu-Lapu",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Esmeralda",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Tank"
-   ],
-   "tips": "Kiting saat dia mode pedang besar; anti-heal membantu."
-  },
-  {
-   "name": "Leomord",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter berkumpul"
-   ],
-   "tips": "Hindari jalur kuda ultinya; CC saat dia naik kuda."
-  },
-  {
-   "name": "Lukas",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter",
-    "Tank"
-   ],
-   "tips": "Bait mode beast-nya lalu kiting; anti-heal membantu."
-  },
-  {
-   "name": "Martis",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Bait skill imunnya; jangan beri kill reset ultinya."
-  },
-  {
-   "name": "Minsitthar",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Diggie",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Hero dash"
-   ],
-   "tips": "Di dalam ultinya dash terkunci; keluar area dulu baru balas."
-  },
-  {
-   "name": "Paquito",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Phoveus",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage tanpa dash"
-   ],
-   "tips": "Hindari combo saat stack-nya penuh; jaga jarak setelah dia dash."
-  },
-  {
-   "name": "Phoveus",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Diggie",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Hero dash"
-   ],
-   "tips": "Jangan dash sembarangan di dekatnya, itu memicu ultinya."
-  },
-  {
-   "name": "Ruby",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Diggie",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Assassin masuk"
-   ],
-   "tips": "Anti-heal dan jangan berkumpul; bait hook ultinya."
-  },
-  {
-   "name": "Silvanna",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Assassin",
-    "Marksman"
-   ],
-   "tips": "Keluar dari lingkaran ultinya dengan purify/dash; jangan 1v1 di dalamnya."
-  },
-  {
-   "name": "Sora",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "CC saat dia ganti form; jangan sendirian menghadapi combo-nya."
-  },
-  {
-   "name": "Sun",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Bedakan clone-nya, serang yang asli; area damage membersihkan clone."
-  },
-  {
-   "name": "Suyou",
-   "role": "Fighter",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Hindari garis skill-nya dan CC setelah dash masuk."
-  },
-  {
-   "name": "Terizla",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Lylia",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Fighter jarak dekat",
-    "Assassin masuk"
-   ],
-   "tips": "Hindari area ultinya, serang setelah skill-nya habis."
-  },
-  {
-   "name": "Thamuz",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Khufra",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Anti-heal dan kiting saat ultinya aktif; jangan adu lama."
-  },
-  {
-   "name": "X.Borg",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Lunox",
-    "Karrie",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter tebal"
-   ],
-   "tips": "Hancurkan armor-nya dari jauh, jangan berdiri di semburan apinya."
-  },
-  {
-   "name": "Yin",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage burst"
-   ],
-   "tips": "Simpan purify/skill kabur untuk domain ultinya; jangan sendirian."
-  },
-  {
-   "name": "Yu Zhong",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP"
-   ],
-   "counters": [
-    "Valir",
-    "Karrie",
-    "Esmeralda"
-   ],
-   "strong_vs": [
-    "Tank tebal",
-    "Fighter jarak dekat"
-   ],
-   "tips": "Beli anti-heal (Dominance Ice/Necklace) dan jangan adu pukul saat pasifnya penuh."
-  },
-  {
-   "name": "Zilong",
-   "role": "Fighter",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jangan split push tanpa vision; CC menghentikan larinya."
-  },
-  {
-   "name": "Aamon",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Rafaela"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Perhatikan shard-nya untuk tahu posisi; CC saat dia muncul dari invis."
-  },
-  {
-   "name": "Fanny",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage tanpa CC"
-   ],
-   "tips": "Ambil buff birunya, pasang CC di jalur kabelnya, jangan sendirian di jungle."
-  },
-  {
-   "name": "Gusion",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Mid"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Mage",
-    "Marksman"
-   ],
-   "tips": "Jangan diam lurus; beli Winter Truncheon/Immortality, CC saat dia masuk."
-  },
-  {
-   "name": "Hanzo",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Cari tubuh aslinya yang tertinggal; jangan adu dengan bayangannya."
-  },
-  {
-   "name": "Hayabusa",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Saber",
-    "Chou",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage burst"
-   ],
-   "tips": "Berdiri dekat minion/tim saat ultinya agar damage terbagi."
-  },
-  {
-   "name": "Helcurt",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Khufra",
-    "Rafaela"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Saat layar gelap, mundur ke turret dan berkumpul dengan tim."
-  },
-  {
-   "name": "Hirara",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "CC keras saat dia masuk; jangan sendirian di jungle."
-  },
-  {
-   "name": "Joy",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "EXP"
-   ],
-   "counters": [
-    "Khufra",
-    "Phoveus",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jangan beri dia dash beruntun mengenai target; CC area."
-  },
-  {
-   "name": "Karina",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jangan beri kill gratis awal; CC dan burst saat dia muncul."
-  },
-  {
-   "name": "Lancelot",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Phoveus"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Bait dash-nya, CC setelah imun skill 2-nya lewat."
-  },
-  {
-   "name": "Ling",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Kaja"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Jaga buff biru, CC saat dia turun dari tembok."
-  },
-  {
-   "name": "Natalia",
-   "role": "Assassin",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Rafaela"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Cek semak dan berkumpul; CC saat dia muncul dari invis."
-  },
-  {
-   "name": "Nolan",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Diggie"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Hindari rift-nya agar tidak kena combo; burst saat dia muncul."
-  },
-  {
-   "name": "Saber",
-   "role": "Assassin",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Winter Truncheon",
-    "Tank tebal"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Marksman"
-   ],
-   "tips": "Beli item imun/Immortality, jangan jalan sendirian tanpa vision."
-  },
-  {
-   "name": "Aurora",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter masuk"
-   ],
-   "tips": "Bait freeze pasifnya dulu; jangan berkumpul saat ultinya siap."
-  },
-  {
-   "name": "Cecilion",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter tebal"
-   ],
-   "tips": "Incar sebelum stack-nya besar di late game; dekati dia."
-  },
-  {
-   "name": "Chang'e",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Berlindung di balik tank/minion saat ultinya; dekati dia."
-  },
-  {
-   "name": "Cyclops",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Saber",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Purify untuk lepas dari ulti kuncinya; dekati dia."
-  },
-  {
-   "name": "Dori",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Marksman"
-   ],
-   "tips": "Hindari ring CC-nya dan jangan beri stack mark; dekati setelah skill habis."
-  },
-  {
-   "name": "Esmeralda",
-   "role": "Mage",
-   "lane": "EXP",
-   "lanes": [
-    "EXP",
-    "Mid"
-   ],
-   "counters": [
-    "Valir",
-    "Lunox",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Beli anti-shield/anti-heal, jangan adu lama saat shield-nya tebal."
-  },
-  {
-   "name": "Eudora",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Assassin masuk"
-   ],
-   "tips": "Beli item magic defense/immortal; jangan jalan sendirian tanpa vision."
-  },
-  {
-   "name": "Gord",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Jangan berdiri di garis laser ultinya; bergerak menyamping."
-  },
-  {
-   "name": "Harith",
-   "role": "Mage",
-   "lane": "Gold",
-   "lanes": [
-    "Gold",
-    "Mid"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "CC keras di area ultinya; jangan adu lama saat dash-nya reset."
-  },
-  {
-   "name": "Harley",
-   "role": "Mage",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Mid"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Beli Winter Truncheon untuk ultinya; CC saat dia teleport masuk."
-  },
-  {
-   "name": "Kadita",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Hindari genangan skill 2-nya, CC setelah dia keluar dari ulti."
-  },
-  {
-   "name": "Kagura",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Lancelot",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage jarak jauh"
-   ],
-   "tips": "Pancing payungnya terlempar, baru masuk; jangan lurus sejajar payung."
-  },
-  {
-   "name": "Kimmy",
-   "role": "Mage",
-   "lane": "Gold",
-   "lanes": [
-    "Gold",
-    "Mid"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Lancelot"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Dekati dan burst; gerakannya terbatas saat menembak."
-  },
-  {
-   "name": "Lunox",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid",
-    "Jungle"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank tebal",
-    "Fighter"
-   ],
-   "tips": "Burst cepat sebelum mode gelapnya menguras HP tim."
-  },
-  {
-   "name": "Luo Yi",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Marksman"
-   ],
-   "tips": "Jangan berkumpul agar mark Yin-Yang tidak meledak berantai."
-  },
-  {
-   "name": "Lylia",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter tebal"
-   ],
-   "tips": "Burst sebelum dia pakai ulti kabur; bait ultinya dulu."
-  },
-  {
-   "name": "Nana",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid",
-    "Roam"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Assassin"
-   ],
-   "tips": "Bait Molina-nya dulu; jangan berkumpul saat ultinya."
-  },
-  {
-   "name": "Novaria",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Dekati dia, tembakannya sakit dari jauh; jangan diam lurus."
-  },
-  {
-   "name": "Odette",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Saber",
-    "Khufra"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Marksman"
-   ],
-   "tips": "CC untuk membatalkan ulti channeling-nya; sebar posisi."
-  },
-  {
-   "name": "Pharsa",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Dekati saat dia ulti (tidak bisa bergerak), jangan berkumpul di hujan ultinya."
-  },
-  {
-   "name": "Selena",
-   "role": "Mage",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Hindari lele stun jarak jauhnya; cek semak dari trap-nya."
-  },
-  {
-   "name": "Vale",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Fighter berkumpul"
-   ],
-   "tips": "Hindari tornado dan area ultinya; dekati setelah skill habis."
-  },
-  {
-   "name": "Valentina",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Mage berulti kuat"
-   ],
-   "tips": "Hati-hati ultimu bisa dicuri; burst cepat sebelum dia meniru."
-  },
-  {
-   "name": "Valir",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid",
-    "Roam"
-   ],
-   "counters": [
-    "Lancelot",
-    "Hayabusa",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter masuk"
-   ],
-   "tips": "Masuk dari samping setelah knockback-nya terpakai."
-  },
-  {
-   "name": "Vexana",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Marksman"
-   ],
-   "tips": "Hindari kutukan dan area ultinya; dekati setelah CC habis."
-  },
-  {
-   "name": "Xavier",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Fanny",
-    "Ling",
-    "Hayabusa"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Mage jarak jauh"
-   ],
-   "tips": "Dekati dia, jangan adu poke jarak jauh; hindari garis ultinya."
-  },
-  {
-   "name": "Yve",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Tank"
-   ],
-   "tips": "Keluar dari area ultinya; dekati saat dia channeling."
-  },
-  {
-   "name": "Zetian",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage jarak jauh"
-   ],
-   "tips": "Dekati dia, jangan adu poke; hindari garis ultinya."
-  },
-  {
-   "name": "Zhask",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Ling",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Hancurkan spawn-nya dulu; jangan adu di area ultinya."
-  },
-  {
-   "name": "Zhuxin",
-   "role": "Mage",
-   "lane": "Mid",
-   "lanes": [
-    "Mid"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Marksman"
-   ],
-   "tips": "Hindari lentera skill-nya; masuk setelah CC-nya terpakai."
-  },
-  {
-   "name": "Beatrix",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Fanny",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Perhatikan senjata yang dipakai; dekati saat shotgun/sniper belum siap."
-  },
-  {
-   "name": "Brody",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Lancelot",
-    "Hayabusa"
-   ],
-   "strong_vs": [
-    "Fighter",
-    "Tank"
-   ],
-   "tips": "Masuk setelah stack-nya kosong; jangan kena poke terus."
-  },
-  {
-   "name": "Bruno",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Khufra",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "CC keras menghentikan dash-nya; jangan adu poke bola pantulnya."
-  },
-  {
-   "name": "Claude",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Khufra",
-    "Chou"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "CC saat ultinya berputar; jangan berkumpul di area ultinya."
-  },
-  {
-   "name": "Clint",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Fanny"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Dekati setelah dash-nya terpakai; dia tidak punya kabur lain."
-  },
-  {
-   "name": "Granger",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold",
-    "Jungle"
-   ],
-   "counters": [
-    "Saber",
-    "Fanny",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Mage"
-   ],
-   "tips": "Dekati dia; peluru terakhirnya paling sakit, hindari garis tembaknya."
-  },
-  {
-   "name": "Hanabi",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Incar duluan, shield-nya hilang kena damage; jangan berkumpul."
-  },
-  {
-   "name": "Irithel",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Incar sebelum late game; jangan kejar saat dia menembak sambil mundur."
-  },
-  {
-   "name": "Ixia",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Ling",
-    "Hayabusa"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Jangan berkumpul sejajar; incir sebelum ultinya menyapu tim."
-  },
-  {
-   "name": "Karrie",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Lancelot"
-   ],
-   "strong_vs": [
-    "Tank tebal",
-    "Fighter"
-   ],
-   "tips": "Burst cepat, jangan adu lama; dia penghancur tank."
-  },
-  {
-   "name": "Layla",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Fanny",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Marksman jarak pendek"
-   ],
-   "tips": "Dekati dan burst, jangkauannya jauh tapi tidak punya dash."
-  },
-  {
-   "name": "Lesley",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Berlindung di balik tank saat ultinya mengunci; dekati dia."
-  },
-  {
-   "name": "Melissa",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Pharsa"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Assassin jarak dekat"
-   ],
-   "tips": "Jangan masuk saat boneka ultinya aktif; serang dari luar jangkauan."
-  },
-  {
-   "name": "Miya",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Incar duluan sebelum late game; jangan biarkan farming bebas."
-  },
-  {
-   "name": "Moskov",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Lancelot"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Jangan berdiri dekat tembok agar tidak terstun; dekati dia."
-  },
-  {
-   "name": "Natan",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Lancelot"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Perhatikan posisi bayangan ultinya; burst cepat."
-  },
-  {
-   "name": "Obsidia",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Ling"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Incar duluan; jangan biarkan dia farming bebas sampai late."
-  },
-  {
-   "name": "Popol and Kupa",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold",
-    "Jungle"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Pharsa"
-   ],
-   "strong_vs": [
-    "Fighter masuk",
-    "Assassin jarak dekat"
-   ],
-   "tips": "Hancurkan Kupa dulu atau serang Popol saat Kupa jauh."
-  },
-  {
-   "name": "Roger",
-   "role": "Marksman",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Gold"
-   ],
-   "counters": [
-    "Khufra",
-    "Valir",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "Kiting saat mode serigala; burst saat mode manusia."
-  },
-  {
-   "name": "Wanwan",
-   "role": "Marksman",
-   "lane": "Gold",
-   "lanes": [
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Khufra",
-    "Kaja"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Jangan beri dia membuka semua weakness; CC keras menghentikan ultinya."
-  },
-  {
-   "name": "Yi Sun-shin",
-   "role": "Marksman",
-   "lane": "Jungle",
-   "lanes": [
-    "Jungle",
-    "Gold"
-   ],
-   "counters": [
-    "Saber",
-    "Hayabusa",
-    "Lancelot"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter berkumpul"
-   ],
-   "tips": "Hindari garis panah ultinya; dekati saat skill kaburnya habis."
-  },
-  {
-   "name": "Angela",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Lolita"
-   ],
-   "strong_vs": [
-    "Assassin masuk",
-    "Fighter"
-   ],
-   "tips": "Incar Angela-nya, bukan hero yang dia masuki; anti-heal membantu."
-  },
-  {
-   "name": "Diggie",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Tigreal",
-    "Atlas",
-    "Franco"
-   ],
-   "tips": "Incar Diggie sebelum war agar ulti anti-CC-nya tidak menyelamatkan timnya."
-  },
-  {
-   "name": "Estes",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Baxia",
-    "Lunox"
-   ],
-   "strong_vs": [
-    "Tank",
-    "Fighter"
-   ],
-   "tips": "Beli anti-heal wajib; fokus Estes duluan saat war."
-  },
-  {
-   "name": "Faramis",
-   "role": "Support",
-   "lane": "Mid",
-   "lanes": [
-    "Mid",
-    "Roam"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Fighter berkumpul",
-    "Assassin masuk"
-   ],
-   "tips": "Jangan adu war di area ulti revive-nya; bait ultinya dulu."
-  },
-  {
-   "name": "Floryn",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Fighter",
-    "Tank"
-   ],
-   "tips": "Anti-heal dan incar Floryn yang selalu di belakang."
-  },
-  {
-   "name": "Kaja",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam",
-    "EXP"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Tank tebal"
-   ],
-   "strong_vs": [
-    "Fanny",
-    "Ling",
-    "Marksman"
-   ],
-   "tips": "Jangan sendirian dekat Kaja level 4; purify membantu lepas tarikannya."
-  },
-  {
-   "name": "Lolita",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Valir",
-    "Lunox",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Marksman proyektil",
-    "Mage proyektil"
-   ],
-   "tips": "Serang dengan skill non-proyektil; bait shield-nya dulu."
-  },
-  {
-   "name": "Marcel",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Diggie",
-    "Valir",
-    "Karrie"
-   ],
-   "strong_vs": [
-    "Assassin masuk",
-    "Fighter berkumpul"
-   ],
-   "tips": "Keluar dari zona stasis-nya; jangan berkumpul saat ultinya."
-  },
-  {
-   "name": "Mathilda",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Khufra",
-    "Saber",
-    "Valir"
-   ],
-   "strong_vs": [
-    "Marksman",
-    "Mage"
-   ],
-   "tips": "CC saat dia mengantar teman; jangan kejar masuk turret."
-  },
-  {
-   "name": "Rafaela",
-   "role": "Support",
-   "lane": "Roam",
-   "lanes": [
-    "Roam"
-   ],
-   "counters": [
-    "Hayabusa",
-    "Lancelot",
-    "Saber"
-   ],
-   "strong_vs": [
-    "Fighter",
-    "Tank"
-   ],
-   "tips": "Burst Rafaela yang tipis; hindari stun ultinya dengan menyebar."
-  }
- ],
- "events": [
-  {
-   "name": "Friend Fest x Avatar: The Last Airbender",
-   "date": "4 Des 2026 – 17 Jan 2027",
-   "reward": "Skin gratis Zilong “Aang” (tukar Friend Coin mulai 16 Des), border, efek spawn",
-   "status": "Resmi"
-  },
-  {
-   "name": "Main Bareng Teman (Team Gathering)",
-   "date": "11 Des 2026 – 4 Jan 2027",
-   "reward": "Skin Special Faramis “Starseer Bishop”",
-   "status": "Resmi"
-  },
-  {
-   "name": "Main Pertandingan untuk Skin Natan",
-   "date": "18 Des 2026 – 17 Jan 2027",
-   "reward": "Skin Elite Natan “Tempus Admiral”",
-   "status": "Resmi"
-  },
-  {
-   "name": "Season 43 + Hero Baru Dori",
-   "date": "16 Des 2026",
-   "reward": "Season 43 “Whimsical Tour”, hero mage Dori, skin season Khufra, tukar Mythic Valentina “Jewel of Envy”",
-   "status": "Resmi"
-  },
-  {
-   "name": "Kadita “Katara” (Lucky Flip)",
-   "date": "Perkiraan 24 Des 2026",
-   "reward": "Skin kolaborasi Kadita “Katara”",
-   "status": "Bocoran"
-  },
-  {
-   "name": "StarLight Desember: Suyou “Frostblade Duelist”",
-   "date": "1 – 31 Des 2026",
-   "reward": "Skin StarLight Suyou",
-   "status": "Resmi"
-  },
-  {
-   "name": "Zodiac Summon: Martis “Capricorn”",
-   "date": "22 Des 2026 – 19 Jan 2027",
-   "reward": "Skin Zodiac Martis, diskon 30% minggu pertama",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Lightborn Stellar Summon",
-   "date": "Mulai 18 Des 2026",
-   "reward": "Draw skin Lightborn (Tigreal, Alucard, Fanny, Harith, Granger)",
-   "status": "Bocoran"
-  },
-  {
-   "name": "M8 World Championship",
-   "date": "Wild Card selesai 20 Des 2026, Swiss Stage 3–10 Jan 2027 Istanbul, Grand Final 23 Jan 2027",
-   "reward": "Turnamen M8; wakil Indonesia Bigetron by Vitality & NAVI di Swiss Stage",
-   "status": "Resmi"
-  },
-  {
-   "name": "M8 Pass: Freya “Ardent Blaze”",
-   "date": "1 Jan 2027",
-   "reward": "Skin M8 Freya “Ardent Blaze”, Prime “Blaze of Dawn” (level 75), Alpha “Nazar Sentinel”; harga 399/699 Diamond masih bocoran",
-   "status": "Resmi"
-  },
-  {
-   "name": "StarLight Januari: Lukas “Wildfang Reckoner”",
-   "date": "Perkiraan 1 Jan 2027",
-   "reward": "Skin StarLight Lukas",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Exquisite Collection Januari: Ixia “Gilded Warden”",
-   "date": "Januari 2027",
-   "reward": "Skin Collector Ixia",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Minggu Natal (Christmas Week)",
-   "date": "22 – 31 Des 2026",
-   "reward": "Event gift box Natal (detail belum diumumkan Moonton)",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Bang Bang Mode (mode 5v5 baru)",
-   "date": "Mulai 24 Des 2026",
-   "reward": "Mode 5v5 cepat tanpa batas role, varian mingguan Overdrive/Skill Draft, duel Golem di menit 10",
-   "status": "Resmi"
-  },
-  {
-   "name": "Exquisite Collection Desember: Lylia “Dragon Charmer”",
-   "date": "1 – 31 Des 2026",
-   "reward": "Draw skin Collector Lylia",
-   "status": "Resmi"
-  },
-  {
-   "name": "Undang Kembali Teman (Call Back Friends)",
-   "date": "4 Des 2026 – 2 Jan 2027",
-   "reward": "Skin Epic pilihan dari rangkaian Friend Fest",
-   "status": "Resmi"
-  },
-  {
-   "name": "Annual StarLight Aldous “Oni Kabuto”",
-   "date": "Akhir Des 2026 (perkiraan)",
-   "reward": "Skin StarLight Tahunan Aldous, terlihat di Advance Server",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Event M8: Eudora “Lightning’s Advent”",
-   "date": "Perkiraan 1 Jan 2027",
-   "reward": "Skin Eudora gratis lewat tugas event M8",
-   "status": "Bocoran"
-  },
-  {
-   "name": "Resale KOF (KOF Bingo)",
-   "date": "Januari 2027, tanggal belum pasti",
-   "reward": "9 skin King of Fighters lama diperkirakan kembali lewat KOF Bingo",
-   "status": "Bocoran"
-  }
- ],
- "sky": {
+  "version": "2.6",
+  "patch": "Season 43 · Patch 2.2.38 (Des 2026)",
   "updated": "2026-12-21",
-  "note": "Jadwal wax dihitung otomatis dari jam HP memakai zona Sky America/Los_Angeles (PST/PDT), ditampilkan dalam WIB.",
-  "events": [
-   {
-    "name": "🕯️ Days of Feast (Pasar Musim Dingin)",
-    "date": "18 Des 2026 15:00 WIB – 8 Jan 2027 14:59 WIB",
-    "desc": "Winter market dekat Village of Dreams, Present Wall berhadiah, snowball fight & snowboard. (18 Des–7 Jan waktu Sky/PST)",
-    "status": "Resmi"
-   },
-   {
-    "name": "👻 Traveling Spirit: Timid Bookworm",
-    "date": "17 Des 2026 15:00 WIB – 21 Des 2026 14:59 WIB",
-    "desc": "Berakhir HARI INI 21 Des 14:59 WIB. Kunjungi Traveling Spirit di Home/Aviary sebelum pergi; siapkan candle untuk node tree-nya.",
-    "status": "Resmi"
-   },
-   {
-    "name": "🌊 Season of Pearl berakhir",
-    "date": "Berakhir 1 Jan 2027 14:59 WIB",
-    "desc": "Selesaikan quest Old Angler & belanjakan Seasonal Candle sebelum season berakhir 31 Des waktu Sky.",
-    "status": "Resmi"
-   },
-   {
-    "name": "🎆 Kembang Api Tahun Baru",
-    "date": "31 Des 2026 17:00 WIB – 1 Jan 2027 19:00 WIB, tiap jam",
-    "desc": "Di Aviary Village & Home, mengikuti pergantian tahun dunia (31 Des 02:00 PST – 1 Jan 04:00 PST).",
-    "status": "Resmi"
-   },
-   {
-    "name": "👻 Traveling Spirit (akhir tahun)",
-    "date": "31 Des 2026 15:00 WIB – 4 Jan 2027 14:59 WIB",
-    "desc": "Nama spirit belum diumumkan resmi saat data ini dibuat.",
-    "status": "Resmi"
-   }
+  "heroes": [
+    {
+      "name": "Akai",
+      "role": "Tank",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Lancelot"
+      ],
+      "tips": "Simpan skill kabur untuk lepas dari putaran ultinya di tembok."
+    },
+    {
+      "name": "Alice",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Mid"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Tank"
+      ],
+      "tips": "Anti-heal wajib; jangan adu lama di area ultinya."
+    },
+    {
+      "name": "Atlas",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Miya",
+        "Layla",
+        "Hanabi"
+      ],
+      "tips": "Jaga jarak dari Fatal Links, jangan gerombol di satu titik."
+    },
+    {
+      "name": "Barats",
+      "role": "Tank",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "EXP"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Lunox"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Jangan beri stack Detona; serang setelah dia membesar dan skill habis."
+    },
+    {
+      "name": "Baxia",
+      "role": "Tank",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Roam"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Esmeralda"
+      ],
+      "strong_vs": [
+        "Fighter sustain",
+        "Healer"
+      ],
+      "tips": "Anti-heal membantumu; hindari jalur roda ultinya."
+    },
+    {
+      "name": "Belerick",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Lunox"
+      ],
+      "strong_vs": [
+        "Marksman attack speed",
+        "Fighter"
+      ],
+      "tips": "Jangan pukul terus saat pasifnya memantul; serang dengan burst magic."
+    },
+    {
+      "name": "Carmilla",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "EXP"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Assassin masuk"
+      ],
+      "tips": "Jangan berdekatan dengan rekan saat ultinya aktif agar damage tidak menyebar."
+    },
+    {
+      "name": "Chip",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Marksman tanpa dash"
+      ],
+      "tips": "Hindari portalnya saat war; jangan berkumpul di titik teleport."
+    },
+    {
+      "name": "Edith",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Karrie",
+        "Lunox",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Tank tebal",
+        "Fighter"
+      ],
+      "tips": "Kiting saat dia mode Phylax; burst setelah ultinya habis."
+    },
+    {
+      "name": "Franco",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Wanwan",
+        "Kagura"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Hayabusa"
+      ],
+      "tips": "Bergerak zig-zag, jangan diam di semak; hook-nya mudah dihindari dengan dash."
+    },
+    {
+      "name": "Fredrinn",
+      "role": "Tank",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "EXP"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Esmeralda"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Assassin masuk"
+      ],
+      "tips": "Beli anti-heal dan jangan adu lama saat energinya penuh."
+    },
+    {
+      "name": "Gatotkaca",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman berkumpul",
+        "Fighter"
+      ],
+      "tips": "Jangan berkumpul saat ultinya siap; sebar posisi tim."
+    },
+    {
+      "name": "Gloo",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Karrie",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage tanpa dash"
+      ],
+      "tips": "Jangan biarkan stack menempel; jaga jarak dan bersihkan dengan purify."
+    },
+    {
+      "name": "Grock",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "EXP"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Lunox"
+      ],
+      "strong_vs": [
+        "Marksman tanpa dash",
+        "Mage burst"
+      ],
+      "tips": [
+        "Jauhi tembok agar shield-nya tidak aktif; kiting terus."
+      ]
+    },
+    {
+      "name": "Hilda",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "EXP"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Esmeralda"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Cek semak, shield-nya aktif di rumput; anti-heal dan kiting."
+    },
+    {
+      "name": "Hylos",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Karrie",
+        "Lunox",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Assassin"
+      ],
+      "tips": "Jangan berdiri di area slow-nya; kiting dari jarak jauh."
+    },
+    {
+      "name": "Johnson",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Marksman tanpa dash",
+        "Mage"
+      ],
+      "tips": "Dengar suara mobilnya, jangan jalan lurus di lane; purify saat tertabrak."
+    },
+    {
+      "name": "Khufra",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Lylia",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Lancelot",
+        "Wanwan"
+      ],
+      "tips": "Bait Bouncing Ball dulu sebelum dash masuk; serang dari jarak jauh."
+    },
+    {
+      "name": "Masha",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Karrie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Kiting dan CC beruntun; jangan 1v1 saat bar HP-nya masih banyak."
+    },
+    {
+      "name": "Minotaur",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Assassin masuk"
+      ],
+      "tips": "Jangan berkumpul saat rage-nya penuh; bait ulti lompatannya."
+    },
+    {
+      "name": "Tigreal",
+      "role": "Tank",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Xavier"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Lancelot",
+        "Hayabusa"
+      ],
+      "tips": "Jangan berkumpul saat ultinya siap; simpan purify/ulti Diggie untuk membatalkan Implosion."
+    },
+    {
+      "name": "Uranus",
+      "role": "Tank",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Karrie",
+        "Esmeralda",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Tank"
+      ],
+      "tips": "Beli anti-heal Necklace/Dominance dan jangan kejar saat regenerasinya aktif."
+    },
+    {
+      "name": "Aldous",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jangan beri stack gratis; berkumpul saat ultinya mengunci target."
+    },
+    {
+      "name": "Alpha",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Anti-heal; hindari garis skill-nya dan jangan adu sustain."
+    },
+    {
+      "name": "Alucard",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Baxia"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Anti-heal wajib, jangan adu pukul saat ultinya aktif."
+    },
+    {
+      "name": "Argus",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter"
+      ],
+      "tips": "Jangan pukul saat ultinya aktif, kiting sampai imunnya habis."
+    },
+    {
+      "name": "Arlott",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Diggie",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jangan beri mark untuk dash beruntun; sebar posisi."
+    },
+    {
+      "name": "Aulus",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Incar sebelum stack-nya penuh di late game; CC saat ulti."
+    },
+    {
+      "name": "Badang",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter jarak dekat"
+      ],
+      "tips": "Jangan dekat tembok; purify untuk lepas dari ultinya."
+    },
+    {
+      "name": "Balmond",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Assassin"
+      ],
+      "tips": "Jangan berkumpul saat ultinya siap; kiting putarannya."
+    },
+    {
+      "name": "Bane",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Jangan berdiri sejajar ultinya; anti-heal untuk sustain-nya."
+    },
+    {
+      "name": "Benedetta",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Phoveus",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Bait skill imunnya dulu, baru CC; jangan lurus sejajar ultinya."
+    },
+    {
+      "name": "Chou",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Khufra",
+        "Diggie",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Hayabusa"
+      ],
+      "tips": "Jangan 1v1 dekat turret musuh; bait ulti tendangannya lalu balas."
+    },
+    {
+      "name": "Cici",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter tebal"
+      ],
+      "tips": "Jangan biarkan dia melompat bebas; CC keras menghentikan mobilitasnya."
+    },
+    {
+      "name": "Dyrroth",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter tebal"
+      ],
+      "tips": "Jangan adu pukul saat lifestealnya aktif; burst dari jauh."
+    },
+    {
+      "name": "Freya",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter"
+      ],
+      "tips": "CC beruntun dan kiting saat ultinya aktif."
+    },
+    {
+      "name": "Guinevere",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Hindari lompatan skill 2-nya; purify saat terangkat."
+    },
+    {
+      "name": "Jawhead",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jaga jarak agar tidak dilempar ke timnya; purify bila perlu."
+    },
+    {
+      "name": "Julian",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Mid"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Bait skill enhanced-nya, lalu balas saat cooldown."
+    },
+    {
+      "name": "Kalea",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Marksman"
+      ],
+      "tips": "Hindari tendangan ke tembok; jaga jarak dari area airnya."
+    },
+    {
+      "name": "Khaleed",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Marksman"
+      ],
+      "tips": "Anti-heal dan hindari area pasirnya; bait ulti dash-nya."
+    },
+    {
+      "name": "Lapu-Lapu",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Esmeralda",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Tank"
+      ],
+      "tips": "Kiting saat dia mode pedang besar; anti-heal membantu."
+    },
+    {
+      "name": "Leomord",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter berkumpul"
+      ],
+      "tips": "Hindari jalur kuda ultinya; CC saat dia naik kuda."
+    },
+    {
+      "name": "Lukas",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter",
+        "Tank"
+      ],
+      "tips": "Bait mode beast-nya lalu kiting; anti-heal membantu."
+    },
+    {
+      "name": "Martis",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Bait skill imunnya; jangan beri kill reset ultinya."
+    },
+    {
+      "name": "Minsitthar",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Diggie",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Hero dash"
+      ],
+      "tips": "Di dalam ultinya dash terkunci; keluar area dulu baru balas."
+    },
+    {
+      "name": "Paquito",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Phoveus",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage tanpa dash"
+      ],
+      "tips": "Hindari combo saat stack-nya penuh; jaga jarak setelah dia dash."
+    },
+    {
+      "name": "Phoveus",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Diggie",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Hero dash"
+      ],
+      "tips": "Jangan dash sembarangan di dekatnya, itu memicu ultinya."
+    },
+    {
+      "name": "Ruby",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Diggie",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Assassin masuk"
+      ],
+      "tips": "Anti-heal dan jangan berkumpul; bait hook ultinya."
+    },
+    {
+      "name": "Silvanna",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Assassin",
+        "Marksman"
+      ],
+      "tips": "Keluar dari lingkaran ultinya dengan purify/dash; jangan 1v1 di dalamnya."
+    },
+    {
+      "name": "Sora",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "CC saat dia ganti form; jangan sendirian menghadapi combo-nya."
+    },
+    {
+      "name": "Sun",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Bedakan clone-nya, serang yang asli; area damage membersihkan clone."
+    },
+    {
+      "name": "Suyou",
+      "role": "Fighter",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Hindari garis skill-nya dan CC setelah dash masuk."
+    },
+    {
+      "name": "Terizla",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Lylia",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Fighter jarak dekat",
+        "Assassin masuk"
+      ],
+      "tips": "Hindari area ultinya, serang setelah skill-nya habis."
+    },
+    {
+      "name": "Thamuz",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Khufra",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Anti-heal dan kiting saat ultinya aktif; jangan adu lama."
+    },
+    {
+      "name": "X.Borg",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Lunox",
+        "Karrie",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter tebal"
+      ],
+      "tips": "Hancurkan armor-nya dari jauh, jangan berdiri di semburan apinya."
+    },
+    {
+      "name": "Yin",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage burst"
+      ],
+      "tips": "Simpan purify/skill kabur untuk domain ultinya; jangan sendirian."
+    },
+    {
+      "name": "Yu Zhong",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP"
+      ],
+      "counters": [
+        "Valir",
+        "Karrie",
+        "Esmeralda"
+      ],
+      "strong_vs": [
+        "Tank tebal",
+        "Fighter jarak dekat"
+      ],
+      "tips": "Beli anti-heal (Dominance Ice/Necklace) dan jangan adu pukul saat pasifnya penuh."
+    },
+    {
+      "name": "Zilong",
+      "role": "Fighter",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jangan split push tanpa vision; CC menghentikan larinya."
+    },
+    {
+      "name": "Aamon",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Rafaela"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Perhatikan shard-nya untuk tahu posisi; CC saat dia muncul dari invis."
+    },
+    {
+      "name": "Fanny",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage tanpa CC"
+      ],
+      "tips": "Ambil buff birunya, pasang CC di jalur kabelnya, jangan sendirian di jungle."
+    },
+    {
+      "name": "Gusion",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Mid"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Mage",
+        "Marksman"
+      ],
+      "tips": "Jangan diam lurus; beli Winter Truncheon/Immortality, CC saat dia masuk."
+    },
+    {
+      "name": "Hanzo",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Cari tubuh aslinya yang tertinggal; jangan adu dengan bayangannya."
+    },
+    {
+      "name": "Hayabusa",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Saber",
+        "Chou",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage burst"
+      ],
+      "tips": "Berdiri dekat minion/tim saat ultinya agar damage terbagi."
+    },
+    {
+      "name": "Helcurt",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Khufra",
+        "Rafaela"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Saat layar gelap, mundur ke turret dan berkumpul dengan tim."
+    },
+    {
+      "name": "Hirara",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "CC keras saat dia masuk; jangan sendirian di jungle."
+    },
+    {
+      "name": "Joy",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "EXP"
+      ],
+      "counters": [
+        "Khufra",
+        "Phoveus",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jangan beri dia dash beruntun mengenai target; CC area."
+    },
+    {
+      "name": "Karina",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jangan beri kill gratis awal; CC dan burst saat dia muncul."
+    },
+    {
+      "name": "Lancelot",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Phoveus"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Bait dash-nya, CC setelah imun skill 2-nya lewat."
+    },
+    {
+      "name": "Ling",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Kaja"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Jaga buff biru, CC saat dia turun dari tembok."
+    },
+    {
+      "name": "Natalia",
+      "role": "Assassin",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Rafaela"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Cek semak dan berkumpul; CC saat dia muncul dari invis."
+    },
+    {
+      "name": "Nolan",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Diggie"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Hindari rift-nya agar tidak kena combo; burst saat dia muncul."
+    },
+    {
+      "name": "Saber",
+      "role": "Assassin",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Winter Truncheon",
+        "Tank tebal"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Marksman"
+      ],
+      "tips": "Beli item imun/Immortality, jangan jalan sendirian tanpa vision."
+    },
+    {
+      "name": "Aurora",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter masuk"
+      ],
+      "tips": "Bait freeze pasifnya dulu; jangan berkumpul saat ultinya siap."
+    },
+    {
+      "name": "Cecilion",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter tebal"
+      ],
+      "tips": "Incar sebelum stack-nya besar di late game; dekati dia."
+    },
+    {
+      "name": "Chang'e",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Berlindung di balik tank/minion saat ultinya; dekati dia."
+    },
+    {
+      "name": "Cyclops",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Saber",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Purify untuk lepas dari ulti kuncinya; dekati dia."
+    },
+    {
+      "name": "Dori",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Marksman"
+      ],
+      "tips": "Hindari ring CC-nya dan jangan beri stack mark; dekati setelah skill habis."
+    },
+    {
+      "name": "Esmeralda",
+      "role": "Mage",
+      "lane": "EXP",
+      "lanes": [
+        "EXP",
+        "Mid"
+      ],
+      "counters": [
+        "Valir",
+        "Lunox",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Beli anti-shield/anti-heal, jangan adu lama saat shield-nya tebal."
+    },
+    {
+      "name": "Eudora",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Assassin masuk"
+      ],
+      "tips": "Beli item magic defense/immortal; jangan jalan sendirian tanpa vision."
+    },
+    {
+      "name": "Gord",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Jangan berdiri di garis laser ultinya; bergerak menyamping."
+    },
+    {
+      "name": "Harith",
+      "role": "Mage",
+      "lane": "Gold",
+      "lanes": [
+        "Gold",
+        "Mid"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "CC keras di area ultinya; jangan adu lama saat dash-nya reset."
+    },
+    {
+      "name": "Harley",
+      "role": "Mage",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Mid"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Beli Winter Truncheon untuk ultinya; CC saat dia teleport masuk."
+    },
+    {
+      "name": "Kadita",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Hindari genangan skill 2-nya, CC setelah dia keluar dari ulti."
+    },
+    {
+      "name": "Kagura",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Lancelot",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage jarak jauh"
+      ],
+      "tips": "Pancing payungnya terlempar, baru masuk; jangan lurus sejajar payung."
+    },
+    {
+      "name": "Kimmy",
+      "role": "Mage",
+      "lane": "Gold",
+      "lanes": [
+        "Gold",
+        "Mid"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Lancelot"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Dekati dan burst; gerakannya terbatas saat menembak."
+    },
+    {
+      "name": "Lunox",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid",
+        "Jungle"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank tebal",
+        "Fighter"
+      ],
+      "tips": "Burst cepat sebelum mode gelapnya menguras HP tim."
+    },
+    {
+      "name": "Luo Yi",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Marksman"
+      ],
+      "tips": "Jangan berkumpul agar mark Yin-Yang tidak meledak berantai."
+    },
+    {
+      "name": "Lylia",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter tebal"
+      ],
+      "tips": "Burst sebelum dia pakai ulti kabur; bait ultinya dulu."
+    },
+    {
+      "name": "Nana",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid",
+        "Roam"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Assassin"
+      ],
+      "tips": "Bait Molina-nya dulu; jangan berkumpul saat ultinya."
+    },
+    {
+      "name": "Novaria",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Dekati dia, tembakannya sakit dari jauh; jangan diam lurus."
+    },
+    {
+      "name": "Odette",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Saber",
+        "Khufra"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Marksman"
+      ],
+      "tips": "CC untuk membatalkan ulti channeling-nya; sebar posisi."
+    },
+    {
+      "name": "Pharsa",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Dekati saat dia ulti (tidak bisa bergerak), jangan berkumpul di hujan ultinya."
+    },
+    {
+      "name": "Selena",
+      "role": "Mage",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Hindari lele stun jarak jauhnya; cek semak dari trap-nya."
+    },
+    {
+      "name": "Vale",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Fighter berkumpul"
+      ],
+      "tips": "Hindari tornado dan area ultinya; dekati setelah skill habis."
+    },
+    {
+      "name": "Valentina",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Mage berulti kuat"
+      ],
+      "tips": "Hati-hati ultimu bisa dicuri; burst cepat sebelum dia meniru."
+    },
+    {
+      "name": "Valir",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid",
+        "Roam"
+      ],
+      "counters": [
+        "Lancelot",
+        "Hayabusa",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter masuk"
+      ],
+      "tips": "Masuk dari samping setelah knockback-nya terpakai."
+    },
+    {
+      "name": "Vexana",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Marksman"
+      ],
+      "tips": "Hindari kutukan dan area ultinya; dekati setelah CC habis."
+    },
+    {
+      "name": "Xavier",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Fanny",
+        "Ling",
+        "Hayabusa"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Mage jarak jauh"
+      ],
+      "tips": "Dekati dia, jangan adu poke jarak jauh; hindari garis ultinya."
+    },
+    {
+      "name": "Yve",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Tank"
+      ],
+      "tips": "Keluar dari area ultinya; dekati saat dia channeling."
+    },
+    {
+      "name": "Zetian",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage jarak jauh"
+      ],
+      "tips": "Dekati dia, jangan adu poke; hindari garis ultinya."
+    },
+    {
+      "name": "Zhask",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Ling",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Hancurkan spawn-nya dulu; jangan adu di area ultinya."
+    },
+    {
+      "name": "Zhuxin",
+      "role": "Mage",
+      "lane": "Mid",
+      "lanes": [
+        "Mid"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Marksman"
+      ],
+      "tips": "Hindari lentera skill-nya; masuk setelah CC-nya terpakai."
+    },
+    {
+      "name": "Beatrix",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Fanny",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Perhatikan senjata yang dipakai; dekati saat shotgun/sniper belum siap."
+    },
+    {
+      "name": "Brody",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Lancelot",
+        "Hayabusa"
+      ],
+      "strong_vs": [
+        "Fighter",
+        "Tank"
+      ],
+      "tips": "Masuk setelah stack-nya kosong; jangan kena poke terus."
+    },
+    {
+      "name": "Bruno",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Khufra",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "CC keras menghentikan dash-nya; jangan adu poke bola pantulnya."
+    },
+    {
+      "name": "Claude",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Khufra",
+        "Chou"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "CC saat ultinya berputar; jangan berkumpul di area ultinya."
+    },
+    {
+      "name": "Clint",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Fanny"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Dekati setelah dash-nya terpakai; dia tidak punya kabur lain."
+    },
+    {
+      "name": "Granger",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold",
+        "Jungle"
+      ],
+      "counters": [
+        "Saber",
+        "Fanny",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Mage"
+      ],
+      "tips": "Dekati dia; peluru terakhirnya paling sakit, hindari garis tembaknya."
+    },
+    {
+      "name": "Hanabi",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Incar duluan, shield-nya hilang kena damage; jangan berkumpul."
+    },
+    {
+      "name": "Irithel",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Incar sebelum late game; jangan kejar saat dia menembak sambil mundur."
+    },
+    {
+      "name": "Ixia",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Ling",
+        "Hayabusa"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Jangan berkumpul sejajar; incir sebelum ultinya menyapu tim."
+    },
+    {
+      "name": "Karrie",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Lancelot"
+      ],
+      "strong_vs": [
+        "Tank tebal",
+        "Fighter"
+      ],
+      "tips": "Burst cepat, jangan adu lama; dia penghancur tank."
+    },
+    {
+      "name": "Layla",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Fanny",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Marksman jarak pendek"
+      ],
+      "tips": "Dekati dan burst, jangkauannya jauh tapi tidak punya dash."
+    },
+    {
+      "name": "Lesley",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Berlindung di balik tank saat ultinya mengunci; dekati dia."
+    },
+    {
+      "name": "Melissa",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Pharsa"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Assassin jarak dekat"
+      ],
+      "tips": "Jangan masuk saat boneka ultinya aktif; serang dari luar jangkauan."
+    },
+    {
+      "name": "Miya",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Incar duluan sebelum late game; jangan biarkan farming bebas."
+    },
+    {
+      "name": "Moskov",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Lancelot"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Jangan berdiri dekat tembok agar tidak terstun; dekati dia."
+    },
+    {
+      "name": "Natan",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Lancelot"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Perhatikan posisi bayangan ultinya; burst cepat."
+    },
+    {
+      "name": "Obsidia",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Ling"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Incar duluan; jangan biarkan dia farming bebas sampai late."
+    },
+    {
+      "name": "Popol and Kupa",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold",
+        "Jungle"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Pharsa"
+      ],
+      "strong_vs": [
+        "Fighter masuk",
+        "Assassin jarak dekat"
+      ],
+      "tips": "Hancurkan Kupa dulu atau serang Popol saat Kupa jauh."
+    },
+    {
+      "name": "Roger",
+      "role": "Marksman",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Gold"
+      ],
+      "counters": [
+        "Khufra",
+        "Valir",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "Kiting saat mode serigala; burst saat mode manusia."
+    },
+    {
+      "name": "Wanwan",
+      "role": "Marksman",
+      "lane": "Gold",
+      "lanes": [
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Khufra",
+        "Kaja"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Jangan beri dia membuka semua weakness; CC keras menghentikan ultinya."
+    },
+    {
+      "name": "Yi Sun-shin",
+      "role": "Marksman",
+      "lane": "Jungle",
+      "lanes": [
+        "Jungle",
+        "Gold"
+      ],
+      "counters": [
+        "Saber",
+        "Hayabusa",
+        "Lancelot"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter berkumpul"
+      ],
+      "tips": "Hindari garis panah ultinya; dekati saat skill kaburnya habis."
+    },
+    {
+      "name": "Angela",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Lolita"
+      ],
+      "strong_vs": [
+        "Assassin masuk",
+        "Fighter"
+      ],
+      "tips": "Incar Angela-nya, bukan hero yang dia masuki; anti-heal membantu."
+    },
+    {
+      "name": "Diggie",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Tigreal",
+        "Atlas",
+        "Franco"
+      ],
+      "tips": "Incar Diggie sebelum war agar ulti anti-CC-nya tidak menyelamatkan timnya."
+    },
+    {
+      "name": "Estes",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Baxia",
+        "Lunox"
+      ],
+      "strong_vs": [
+        "Tank",
+        "Fighter"
+      ],
+      "tips": "Beli anti-heal wajib; fokus Estes duluan saat war."
+    },
+    {
+      "name": "Faramis",
+      "role": "Support",
+      "lane": "Mid",
+      "lanes": [
+        "Mid",
+        "Roam"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Fighter berkumpul",
+        "Assassin masuk"
+      ],
+      "tips": "Jangan adu war di area ulti revive-nya; bait ultinya dulu."
+    },
+    {
+      "name": "Floryn",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Fighter",
+        "Tank"
+      ],
+      "tips": "Anti-heal dan incar Floryn yang selalu di belakang."
+    },
+    {
+      "name": "Kaja",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam",
+        "EXP"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Tank tebal"
+      ],
+      "strong_vs": [
+        "Fanny",
+        "Ling",
+        "Marksman"
+      ],
+      "tips": "Jangan sendirian dekat Kaja level 4; purify membantu lepas tarikannya."
+    },
+    {
+      "name": "Lolita",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Valir",
+        "Lunox",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Marksman proyektil",
+        "Mage proyektil"
+      ],
+      "tips": "Serang dengan skill non-proyektil; bait shield-nya dulu."
+    },
+    {
+      "name": "Marcel",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Diggie",
+        "Valir",
+        "Karrie"
+      ],
+      "strong_vs": [
+        "Assassin masuk",
+        "Fighter berkumpul"
+      ],
+      "tips": "Keluar dari zona stasis-nya; jangan berkumpul saat ultinya."
+    },
+    {
+      "name": "Mathilda",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Khufra",
+        "Saber",
+        "Valir"
+      ],
+      "strong_vs": [
+        "Marksman",
+        "Mage"
+      ],
+      "tips": "CC saat dia mengantar teman; jangan kejar masuk turret."
+    },
+    {
+      "name": "Rafaela",
+      "role": "Support",
+      "lane": "Roam",
+      "lanes": [
+        "Roam"
+      ],
+      "counters": [
+        "Hayabusa",
+        "Lancelot",
+        "Saber"
+      ],
+      "strong_vs": [
+        "Fighter",
+        "Tank"
+      ],
+      "tips": "Burst Rafaela yang tipis; hindari stun ultinya dengan menyebar."
+    }
   ],
-  "daily": {
-   "title": "📜 Misi Harian Sky — 20 Des 2026",
-   "date": "2026-12-20",
-   "realm": "Hidden Forest",
-   "verified": true,
-   "note": "✅ Terverifikasi hari ini (20 Des 2026, realm Hidden Forest) dari menu Daily Quests in-game yang ditampilkan video komunitas 20 Des 2026. Hari Sky mulai 15:00 WIB dan reset 15:00 WIB besoknya. Ambil misi dulu dari Quest Giver/Return Shrine di Home atau Ancestor di Aviary Village, ketuk pojok kiri atas layar untuk cek progres, lalu klaim hadiahnya di tempat yang sama sebelum reset. Di bawah misi hari ini ada panduan umum per jenis misi.",
-   "reward": "1 Seasonal Candle per misi (total 4) + 1 Seasonal Candle dari mengumpulkan 4 cluster cahaya musiman di Hidden Forest (rotasi 1, area awal realm). Season aktif: Season of Pearl.",
-   "quests": [
+  "events": [
     {
-     "type": "Social",
-     "title": "High-Five a friend (tos/high-five dengan teman)",
-     "location": "Di mana saja bersama teman — bisa juga ke Guide/Spirit yang punya interaksi high-five (mis. di Treehouse Hidden Forest bila sudah dibuka)",
-     "steps": [
-      "Temui teman yang sudah membuka interaksi High-Five di friendship tree kalian (high-five biasa atau double-five sama-sama dihitung).",
-      "Dekati teman itu, ketuk ikon High-Five, dan lakukan tos-nya.",
-      "Alternatif tanpa teman: high-five Guide/Spirit yang menyediakan interaksi itu, mis. quest giver di Treehouse Hidden Forest bila interaksinya sudah kamu buka.",
-      "Misi selesai setelah animasi high-five berhasil."
-     ],
-     "reward": "1 Seasonal Candle"
+      "name": "Friend Fest x Avatar: The Last Airbender",
+      "date": "4 Des 2026 – 17 Jan 2027",
+      "reward": "Skin gratis Zilong “Aang” (tukar Friend Coin mulai 16 Des), border, efek spawn",
+      "status": "Resmi"
     },
     {
-     "type": "Ecology",
-     "title": "Light 20 candles (nyalakan 20 lilin)",
-     "location": "Di mana saja — paling cepat sambil jalan di Hidden Forest (Forest Courtyard, Forest Brook, Boneyard)",
-     "steps": [
-      "Nyalakan lilin/cluster lilin apa pun yang kamu temui; semua jenis lilin dihitung.",
-      "Sambil menyelesaikan misi lain di Hidden Forest, nyalakan cluster di sepanjang jalan sampai progresnya 20.",
-      "Kalau lilin di sekitarmu sudah menyala semua (sudah dinyalakan pemain lain), pindah area atau ganti server dengan keluar-masuk realm."
-     ],
-     "reward": "1 Seasonal Candle"
+      "name": "Main Bareng Teman (Team Gathering)",
+      "date": "11 Des 2026 – 4 Jan 2027",
+      "reward": "Skin Special Faramis “Starseer Bishop”",
+      "status": "Resmi"
     },
     {
-     "type": "Spirit",
-     "title": "Seek out Dismayed Hunter (cari Dismayed Hunter)",
-     "location": "Hidden Forest — Boneyard, di bawah ledge/tebing kecil sebelah kanan setelah masuk area Boneyard dari Forest Brook",
-     "steps": [
-      "Masuk portal Hidden Forest, lewati Forest Courtyard lalu Forest Brook mengikuti sungai.",
-      "Masuk ke area Boneyard; langsung lihat ke kanan, Dismayed Hunter ada di bawah ledge yang terlindung dari hujan.",
-      "Dekati dan temui Spirit itu sampai notifikasi Daily Quest Complete muncul (ini misi unik Hide'n'Seek Pioneer: cari Dismayed Hunter).",
-      "Catatan: kalau Spirit pemberi misi belum pernah kamu hidupkan memorinya, hidupkan dulu memorinya agar misi aslinya diberikan."
-     ],
-     "reward": "1 Seasonal Candle"
+      "name": "Main Pertandingan untuk Skin Natan",
+      "date": "18 Des 2026 – 17 Jan 2027",
+      "reward": "Skin Elite Natan “Tempus Admiral”",
+      "status": "Resmi"
     },
     {
-     "type": "Ecology",
-     "title": "Catch the wandering lights in the Forest Brook (tangkap cahaya berkelana di Forest Brook)",
-     "location": "Hidden Forest — Forest Brook, area sungai dengan gazebo batu",
-     "steps": [
-      "Dari Forest Courtyard, masuk gerbang menuju Forest Brook (area sungai di tengah hutan).",
-      "Cari cahaya berkelana (wandering light) yang melayang bergerak di sekitar sungai/gazebo.",
-      "Terbang/kejar dan sentuh cahaya itu sampai tertangkap; ulangi bila progres misi meminta lebih dari satu.",
-      "Hati-hati hujan menguras energi cape — isi ulang di bawah gazebo, dekat jamur bercahaya, atau cluster lilin."
-     ],
-     "reward": "1 Seasonal Candle"
+      "name": "Season 43 + Hero Baru Dori",
+      "date": "16 Des 2026",
+      "reward": "Season 43 “Whimsical Tour”, hero mage Dori, skin season Khufra, tukar Mythic Valentina “Jewel of Envy”",
+      "status": "Resmi"
+    },
+    {
+      "name": "Kadita “Katara” (Lucky Flip)",
+      "date": "Perkiraan 24 Des 2026",
+      "reward": "Skin kolaborasi Kadita “Katara”",
+      "status": "Bocoran"
+    },
+    {
+      "name": "StarLight Desember: Suyou “Frostblade Duelist”",
+      "date": "1 – 31 Des 2026",
+      "reward": "Skin StarLight Suyou",
+      "status": "Resmi"
+    },
+    {
+      "name": "Zodiac Summon: Martis “Capricorn”",
+      "date": "22 Des 2026 – 19 Jan 2027",
+      "reward": "Skin Zodiac Martis, diskon 30% minggu pertama",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Lightborn Stellar Summon",
+      "date": "Mulai 18 Des 2026",
+      "reward": "Draw skin Lightborn (Tigreal, Alucard, Fanny, Harith, Granger)",
+      "status": "Bocoran"
+    },
+    {
+      "name": "M8 World Championship",
+      "date": "Wild Card selesai 20 Des 2026, Swiss Stage 3–10 Jan 2027 Istanbul, Grand Final 23 Jan 2027",
+      "reward": "Turnamen M8; wakil Indonesia Bigetron by Vitality & NAVI di Swiss Stage",
+      "status": "Resmi"
+    },
+    {
+      "name": "M8 Pass: Freya “Ardent Blaze”",
+      "date": "1 Jan 2027",
+      "reward": "Skin M8 Freya “Ardent Blaze”, Prime “Blaze of Dawn” (level 75), Alpha “Nazar Sentinel”; harga 399/699 Diamond masih bocoran",
+      "status": "Resmi"
+    },
+    {
+      "name": "StarLight Januari: Lukas “Wildfang Reckoner”",
+      "date": "Perkiraan 1 Jan 2027",
+      "reward": "Skin StarLight Lukas",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Exquisite Collection Januari: Ixia “Gilded Warden”",
+      "date": "Januari 2027",
+      "reward": "Skin Collector Ixia",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Minggu Natal (Christmas Week)",
+      "date": "22 – 31 Des 2026",
+      "reward": "Event gift box Natal (detail belum diumumkan Moonton)",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Bang Bang Mode (mode 5v5 baru)",
+      "date": "Mulai 24 Des 2026",
+      "reward": "Mode 5v5 cepat tanpa batas role, varian mingguan Overdrive/Skill Draft, duel Golem di menit 10",
+      "status": "Resmi"
+    },
+    {
+      "name": "Exquisite Collection Desember: Lylia “Dragon Charmer”",
+      "date": "1 – 31 Des 2026",
+      "reward": "Draw skin Collector Lylia",
+      "status": "Resmi"
+    },
+    {
+      "name": "Undang Kembali Teman (Call Back Friends)",
+      "date": "4 Des 2026 – 2 Jan 2027",
+      "reward": "Skin Epic pilihan dari rangkaian Friend Fest",
+      "status": "Resmi"
+    },
+    {
+      "name": "Annual StarLight Aldous “Oni Kabuto”",
+      "date": "Akhir Des 2026 (perkiraan)",
+      "reward": "Skin StarLight Tahunan Aldous, terlihat di Advance Server",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Event M8: Eudora “Lightning’s Advent”",
+      "date": "Perkiraan 1 Jan 2027",
+      "reward": "Skin Eudora gratis lewat tugas event M8",
+      "status": "Bocoran"
+    },
+    {
+      "name": "Resale KOF (KOF Bingo)",
+      "date": "Januari 2027, tanggal belum pasti",
+      "reward": "9 skin King of Fighters lama diperkirakan kembali lewat KOF Bingo",
+      "status": "Bocoran"
     }
-   ],
-   "guide": [
-    {
-     "type": "Social",
-     "title": "Panduan umum: Social",
-     "location": "Home, Aviary, atau realm hari itu",
-     "steps": [
-      "Contoh: wave/emote ke pemain, duduk di bench bareng orang asing, kirim gift, pegangan tangan, atau call ke beberapa pemain.",
-      "Selesaikan sesuai teks misi di pojok kiri atas layar."
-     ],
-     "reward": "1 Seasonal Candle (saat season aktif)"
-    },
-    {
-     "type": "Seasonal",
-     "title": "Panduan umum: Seasonal",
-     "location": "Realm hari itu / area season aktif",
-     "steps": [
-      "Tugas mengikuti tema season (sekarang Season of Pearl), mis. forge a candle atau kumpulkan cahaya musiman.",
-      "Ikuti penanda/teks misi; cluster cahaya musiman ada di realm hari itu."
-     ],
-     "reward": "1 Seasonal Candle (saat season aktif)"
-    },
-    {
-     "type": "Ecology",
-     "title": "Panduan umum: Ecology",
-     "location": "Realm hari itu",
-     "steps": [
-      "Contoh: kagumi sapling 60 detik, tangkap wandering light, bakar tanaman gelap, meditasi di shrine, kunjungi bonfire/geyser.",
-      "Lokasi persisnya mengikuti realm hari itu; cek teks misi."
-     ],
-     "reward": "1 Seasonal Candle (saat season aktif)"
-    },
-    {
-     "type": "Spirit",
-     "title": "Panduan umum: Spirit",
-     "location": "Realm hari itu",
-     "steps": [
-      "Relive memori Spirit yang disebut (atau Spirit mana pun di realm itu bila teksnya umum).",
-      "Nyalakan Spirit, ikuti fragmen memori, ketuk emote di akhir."
-     ],
-     "reward": "1 Seasonal Candle (saat season aktif)"
+  ],
+  "sky": {
+    "updated": "2026-12-21",
+    "note": "Jadwal wax dihitung otomatis dari jam HP memakai zona Sky America/Los_Angeles (PST/PDT), ditampilkan dalam WIB.",
+    "events": [
+      {
+        "name": "🕯️ Days of Feast (Pasar Musim Dingin)",
+        "date": "18 Des 2026 15:00 WIB – 8 Jan 2027 14:59 WIB",
+        "desc": "Winter market dekat Village of Dreams, Present Wall berhadiah, snowball fight & snowboard. (18 Des–7 Jan waktu Sky/PST)",
+        "status": "Resmi"
+      },
+      {
+        "name": "👻 Traveling Spirit: Timid Bookworm",
+        "date": "17 Des 2026 15:00 WIB – 21 Des 2026 14:59 WIB",
+        "desc": "Berakhir HARI INI 21 Des 14:59 WIB. Kunjungi Traveling Spirit di Home/Aviary sebelum pergi; siapkan candle untuk node tree-nya.",
+        "status": "Resmi"
+      },
+      {
+        "name": "🌊 Season of Pearl berakhir",
+        "date": "Berakhir 1 Jan 2027 14:59 WIB",
+        "desc": "Selesaikan quest Old Angler & belanjakan Seasonal Candle sebelum season berakhir 31 Des waktu Sky.",
+        "status": "Resmi"
+      },
+      {
+        "name": "🎆 Kembang Api Tahun Baru",
+        "date": "31 Des 2026 17:00 WIB – 1 Jan 2027 19:00 WIB, tiap jam",
+        "desc": "Di Aviary Village & Home, mengikuti pergantian tahun dunia (31 Des 02:00 PST – 1 Jan 04:00 PST).",
+        "status": "Resmi"
+      },
+      {
+        "name": "👻 Traveling Spirit (akhir tahun)",
+        "date": "31 Des 2026 15:00 WIB – 4 Jan 2027 14:59 WIB",
+        "desc": "Nama spirit belum diumumkan resmi saat data ini dibuat.",
+        "status": "Resmi"
+      }
+    ],
+    "daily": {
+      "title": "📜 Misi Harian Sky — 21 Des 2026",
+      "date": "2026-12-21",
+      "realm": "Valley of Triumph",
+      "verified": true,
+      "note": "✅ Terverifikasi hari ini (21 Des 2026, realm Valley of Triumph/Hermit Valley) dari video komunitas 21 Des 2026 dan tracker misi harian komunitas yang cocok satu sama lain. Hari Sky mulai 15:00 WIB dan reset 15:00 WIB besoknya. Ambil misi dulu dari Quest Giver/Return Shrine di Home atau Ancestor di Aviary Village, ketuk pojok kiri atas layar untuk cek progres, lalu klaim hadiahnya di tempat yang sama sebelum reset. Di bawah misi hari ini ada panduan umum per jenis misi.",
+      "reward": "1 Seasonal Candle per misi (total 4) + 1 Seasonal Candle dari mengumpulkan 4 cluster cahaya musiman di Valley of Triumph (rotasi 2, area social/ice rink). Season aktif: Season of Pearl.",
+      "quests": [
+        {
+          "type": "Social",
+          "title": "Hug a friend (peluk teman)",
+          "location": "Di mana saja bersama teman yang sudah membuka interaksi Hug di friendship tree kalian",
+          "steps": [
+            "Temui teman yang sudah membuka interaksi Hug (peluk biasa atau bearhug sama-sama dihitung).",
+            "Dekati teman itu, ketuk ikon Hug, dan lakukan pelukannya sampai animasinya selesai.",
+            "Kalau belum ada teman online, selesaikan 3 misi lain dulu lalu cek lagi daftar temanmu sebelum reset 15:00 WIB besok."
+          ],
+          "reward": "1 Seasonal Candle"
+        },
+        {
+          "type": "Spirit",
+          "title": "Relive Bearhug Hermit's memory from Valley of Triumph (hidupkan memori Bearhug Hermit)",
+          "location": "Valley of Triumph — Village of Dreams, di belakang bangunan dekat tangga menuju platform perahu/gondola",
+          "steps": [
+            "Masuk portal Valley of Triumph lalu menuju Village of Dreams.",
+            "Cari Bearhug Hermit (si Yeti) di belakang bangunan dekat tangga ke platform perahu, lalu nyalakan Spirit-nya.",
+            "Ikuti fragmen memori yang muncul sampai selesai, lalu ketuk emote di akhir memori.",
+            "Misi selesai setelah memori tuntas dan notifikasi Daily Quest Complete muncul."
+          ],
+          "reward": "1 Seasonal Candle"
+        },
+        {
+          "type": "Ecology",
+          "title": "Catch the wandering lights atop Hermit Valley (tangkap cahaya berkelana di puncak Hermit Valley)",
+          "location": "Valley of Triumph — Hermit Valley, area bersalju di atas Village of Dreams (naik gondola dari puncak slope Village)",
+          "steps": [
+            "Dari Village of Dreams, naik gondola di puncak slope menuju Hermit Valley. Kalau gondola belum terbuka, mulai dulu quest ke-3 Dreams Guide untuk mengaktifkannya.",
+            "Di puncak Hermit Valley, cari cahaya berkelana (wandering light) yang melayang bergerak di sekitar area gua Hermit.",
+            "Terbang/kejar dan sentuh cahaya itu sampai tertangkap; ulangi bila progres misi meminta lebih dari satu."
+          ],
+          "reward": "1 Seasonal Candle"
+        },
+        {
+          "type": "Ecology",
+          "title": "Admire the rainbow in Hermit Valley for a short while (kagumi pelangi di Hermit Valley sebentar)",
+          "location": "Valley of Triumph — Hermit Valley, menghadap pelangi yang muncul di area puncak bersalju",
+          "steps": [
+            "Naik gondola dari Village of Dreams ke Hermit Valley (sekalian dengan misi wandering lights di atas).",
+            "Cari pelangi di Hermit Valley, lalu berdiri/duduk diam menghadap pelangi itu.",
+            "Tetap diam di tempat sampai progres misi penuh dan notifikasi Daily Quest Complete muncul; jangan terbang menjauh di tengah jalan."
+          ],
+          "reward": "1 Seasonal Candle"
+        }
+      ],
+      "guide": [
+        {
+          "type": "Social",
+          "title": "Panduan umum: Social",
+          "location": "Home, Aviary, atau realm hari itu",
+          "steps": [
+            "Contoh: wave/emote ke pemain, duduk di bench bareng orang asing, kirim gift, pegangan tangan, atau call ke beberapa pemain.",
+            "Selesaikan sesuai teks misi di pojok kiri atas layar."
+          ],
+          "reward": "1 Seasonal Candle (saat season aktif)"
+        },
+        {
+          "type": "Seasonal",
+          "title": "Panduan umum: Seasonal",
+          "location": "Realm hari itu / area season aktif",
+          "steps": [
+            "Tugas mengikuti tema season (sekarang Season of Pearl), mis. forge a candle atau kumpulkan cahaya musiman.",
+            "Ikuti penanda/teks misi; cluster cahaya musiman ada di realm hari itu."
+          ],
+          "reward": "1 Seasonal Candle (saat season aktif)"
+        },
+        {
+          "type": "Ecology",
+          "title": "Panduan umum: Ecology",
+          "location": "Realm hari itu",
+          "steps": [
+            "Contoh: kagumi sapling 60 detik, tangkap wandering light, bakar tanaman gelap, meditasi di shrine, kunjungi bonfire/geyser.",
+            "Lokasi persisnya mengikuti realm hari itu; cek teks misi."
+          ],
+          "reward": "1 Seasonal Candle (saat season aktif)"
+        },
+        {
+          "type": "Spirit",
+          "title": "Panduan umum: Spirit",
+          "location": "Realm hari itu",
+          "steps": [
+            "Relive memori Spirit yang disebut (atau Spirit mana pun di realm itu bila teksnya umum).",
+            "Nyalakan Spirit, ikuti fragmen memori, ketuk emote di akhir."
+          ],
+          "reward": "1 Seasonal Candle (saat season aktif)"
+        }
+      ],
+      "sources": [
+        "Video komunitas 21 Des 2026 (Ezel Snow, youtube.com/shorts/f50HZDhbxrE): relive Bearhug Hermit, hug a friend, catch wandering lights atop Hermit Valley, admire rainbow in Hermit Valley; cluster musiman di area social/ice rink Valley",
+        "Sky Daily Quest Tracker komunitas (sky.dominicwild.com) 21 Des 2026: Relive Bearhug Hermit's memory from Valley of Triumph, Admire the rainbow in Hermit Valley for a short while, Catch the wandering lights atop Hermit Valley",
+        "Sky Wiki (Fandom): Season of Pearl — rotasi Seasonal Candle 21 Des rotasi 2 di Valley of Triumph; Bearhug Hermit di Village of Dreams belakang bangunan dekat tangga perahu; Hermit Valley di atas Village of Dreams via gondola",
+        "Help Center resmi TGC: 4 jenis daily quest & hadiah Seasonal Candle"
+      ]
     }
-   ],
-   "sources": [
-    "Video komunitas 20 Des 2026 menampilkan menu Daily Quests in-game: High-Five a friend, Light 20 candles, Seek out Dismayed Hunter, Catch the wandering lights in the Forest Brook (youtube.com/watch?v=7o1F2Px3iX0)",
-    "Sky Wiki (Fandom): Season of Pearl — rotasi Seasonal Candle 20 Des di Hidden Forest rotasi 1; Dismayed Hunter di Boneyard; misi unik Hide'n'Seek Pioneer 'Seek out Dismayed Hunter'; High-Five bisa ke Guide/Spirit/teman dan Light 20 candles semua jenis lilin dihitung",
-    "Help Center resmi TGC: 4 jenis daily quest & hadiah Seasonal Candle"
-   ]
   }
- }
 }
